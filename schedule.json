@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "29.11.2026, 00:01:02",
+  "fetchedAtParis": "29.11.2026, 00:06:01",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -10,14 +10,6 @@
       "title": "Bibliothèque François-Mitterrand",
       "destination": "Ivry-sur-Seine",
       "rows": [
-        {
-          "from": "00:00",
-          "to": "00:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "E",
-          "status": "onTime"
-        },
         {
           "from": "00:30",
           "to": "00:33",
@@ -46,7 +38,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "00:02",
+          "from": "00:42",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -54,7 +46,7 @@
           "status": "onTime"
         },
         {
-          "from": "00:42",
+          "from": "01:02",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -70,14 +62,6 @@
       "title": "Bibliothèque François-Mitterrand",
       "destination": "Ivry-sur-Seine",
       "rows": [
-        {
-          "from": "00:00",
-          "to": "00:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "E",
-          "status": "onTime"
-        },
         {
           "from": "00:30",
           "to": "00:33",
@@ -121,7 +105,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "23:58",
+          "from": "00:24",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -129,7 +113,7 @@
           "status": "onTime"
         },
         {
-          "from": "00:24",
+          "from": "01:24",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -146,7 +130,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "00:04",
+          "from": "00:23",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -154,7 +138,7 @@
           "status": "onTime"
         },
         {
-          "from": "00:23",
+          "from": "01:03",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -172,6 +156,14 @@
       "rows": [
         {
           "from": "00:30",
+          "to": "",
+          "train": "323",
+          "destinationName": "Hôpital Jean Rostand",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "00:50",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -226,14 +218,6 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "00:00",
-          "to": "00:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "E",
-          "status": "onTime"
-        },
-        {
           "from": "00:30",
           "to": "00:33",
           "train": "ROMI",
@@ -244,6 +228,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-11-28T22:56:03.202522Z",
-  "busFetchedAtParis": "28.11.2026, 23:56:03"
+  "busFetchedAt": "2026-11-28T23:06:01.568841Z",
+  "busFetchedAtParis": "29.11.2026, 00:06:01"
 }
