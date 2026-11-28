@@ -1,13 +1,13 @@
 {
-  "fetchedAtParis": "28.11.2026, 23:11:02",
+  "fetchedAtParis": "28.11.2026, 23:16:05",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "23:29",
-          "to": "23:31",
+          "from": "23:28",
+          "to": "23:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -63,8 +63,8 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "23:29",
-          "to": "23:31",
+          "from": "23:28",
+          "to": "23:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -88,7 +88,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "23:13",
+          "from": "23:47",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -96,7 +96,7 @@
           "status": "onTime"
         },
         {
-          "from": "23:47",
+          "from": "00:02",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -169,6 +169,14 @@
           "destinationName": "Église de Saint-Mandé",
           "platform": "",
           "status": "onTime"
+        },
+        {
+          "from": "23:54",
+          "to": "",
+          "train": "325",
+          "destinationName": "Église de Saint-Mandé",
+          "platform": "",
+          "status": "onTime"
         }
       ]
     },
@@ -204,14 +212,6 @@
       "title": "Molière",
       "destination": "Hôpital Jean Rostand",
       "rows": [
-        {
-          "from": "23:15",
-          "to": "",
-          "train": "323",
-          "destinationName": "Hôpital Jean Rostand",
-          "platform": "",
-          "status": "onTime"
-        },
         {
           "from": "23:29",
           "to": "",
@@ -294,6 +294,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-11-28T22:11:02.780275Z",
-  "busFetchedAtParis": "28.11.2026, 23:11:02"
+  "busFetchedAt": "2026-11-28T22:16:05.891303Z",
+  "busFetchedAtParis": "28.11.2026, 23:16:05"
 }
