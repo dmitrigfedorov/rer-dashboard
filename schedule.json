@@ -1,18 +1,10 @@
 {
-  "fetchedAtParis": "28.11.2026, 22:56:02",
+  "fetchedAtParis": "28.11.2026, 23:01:02",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
-        {
-          "from": "22:59",
-          "to": "23:00",
-          "train": "ZORA",
-          "destinationName": "Paris Austerlitz",
-          "platform": "2B",
-          "status": "onTime"
-        },
         {
           "from": "23:28",
           "to": "23:30",
@@ -71,16 +63,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "22:59",
-          "to": "23:00",
+          "from": "23:28",
+          "to": "23:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "23:28",
-          "to": "23:30",
+          "from": "23:58",
+          "to": "00:00",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -96,7 +88,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "23:04",
+          "from": "23:05",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -104,7 +96,7 @@
           "status": "onTime"
         },
         {
-          "from": "23:19",
+          "from": "23:05",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -169,7 +161,24 @@
       "line": "325",
       "title": "Jean-Jacques Rousseau",
       "destination": "Église de Saint-Mandé",
-      "rows": []
+      "rows": [
+        {
+          "from": "23:09",
+          "to": "",
+          "train": "325",
+          "destinationName": "Église de Saint-Mandé",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "23:37",
+          "to": "",
+          "train": "325",
+          "destinationName": "Église de Saint-Mandé",
+          "platform": "",
+          "status": "onTime"
+        }
+      ]
     },
     {
       "card": "bus-125",
@@ -179,7 +188,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "22:53",
+          "from": "23:07",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -187,7 +196,7 @@
           "status": "onTime"
         },
         {
-          "from": "23:03",
+          "from": "00:03",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -204,7 +213,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "22:55",
+          "from": "23:15",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -212,7 +221,7 @@
           "status": "onTime"
         },
         {
-          "from": "23:15",
+          "from": "23:29",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -293,6 +302,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-11-28T21:51:03.039508Z",
-  "busFetchedAtParis": "28.11.2026, 22:51:03"
+  "busFetchedAt": "2026-11-28T22:01:02.549087Z",
+  "busFetchedAtParis": "28.11.2026, 23:01:02"
 }
