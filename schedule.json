@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "29.11.2026, 01:41:05",
+  "fetchedAtParis": "29.11.2026, 01:46:02",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -29,7 +29,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "02:02",
+          "from": "02:00",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -60,16 +60,7 @@
       "line": "325",
       "title": "Jean-Jacques Rousseau",
       "destination": "Église de Saint-Mandé",
-      "rows": [
-        {
-          "from": "01:43",
-          "to": "",
-          "train": "325",
-          "destinationName": "Église de Saint-Mandé",
-          "platform": "",
-          "status": "onTime"
-        }
-      ]
+      "rows": []
     },
     {
       "card": "bus-125",
@@ -78,14 +69,6 @@
       "title": "Jean-Jacques Rousseau",
       "destination": "Jean Le Galleu",
       "rows": [
-        {
-          "from": "01:44",
-          "to": "",
-          "train": "125",
-          "destinationName": "Jean Le Galleu",
-          "platform": "",
-          "status": "onTime"
-        },
         {
           "from": "02:08",
           "to": "",
@@ -142,6 +125,6 @@
       "rows": []
     }
   ],
-  "busFetchedAt": "2026-11-29T00:36:07.982314Z",
-  "busFetchedAtParis": "29.11.2026, 01:36:07"
+  "busFetchedAt": "2026-11-29T00:46:02.431503Z",
+  "busFetchedAtParis": "29.11.2026, 01:46:02"
 }
