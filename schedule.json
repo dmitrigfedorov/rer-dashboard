@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "29.11.2026, 13:06:02",
+  "fetchedAtParis": "29.11.2026, 13:11:02",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -96,7 +96,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "13:15",
+          "from": "13:13",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -146,7 +146,7 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "13:08",
+          "from": "13:21",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -154,7 +154,7 @@
           "status": "onTime"
         },
         {
-          "from": "13:21",
+          "from": "13:25",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -204,7 +204,7 @@
           "status": "onTime"
         },
         {
-          "from": "13:20",
+          "from": "13:30",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -270,19 +270,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "13:10",
-          "to": "13:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "13:25",
           "to": "13:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "13:40",
+          "to": "13:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "C",
           "status": "onTime"
         }
       ]
@@ -310,6 +310,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-11-29T12:01:05.118050Z",
-  "busFetchedAtParis": "29.11.2026, 13:01:05"
+  "busFetchedAt": "2026-11-29T12:11:02.725093Z",
+  "busFetchedAtParis": "29.11.2026, 13:11:02"
 }
