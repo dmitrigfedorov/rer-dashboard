@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "29.11.2026, 16:36:05",
+  "fetchedAtParis": "29.11.2026, 16:41:06",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -96,7 +96,15 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "16:58",
+          "from": "16:56",
+          "to": "",
+          "train": "325",
+          "destinationName": "Quai de la Gare",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "17:03",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -138,7 +146,7 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "16:34",
+          "from": "16:43",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -146,7 +154,7 @@
           "status": "onTime"
         },
         {
-          "from": "16:42",
+          "from": "16:53",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -163,7 +171,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "16:32",
+          "from": "16:45",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -171,7 +179,7 @@
           "status": "onTime"
         },
         {
-          "from": "16:44",
+          "from": "16:54",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -213,7 +221,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "16:35",
+          "from": "17:07",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -221,7 +229,7 @@
           "status": "onTime"
         },
         {
-          "from": "17:07",
+          "from": "17:23",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -262,19 +270,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "16:40",
-          "to": "16:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "16:55",
           "to": "17:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "17:10",
+          "to": "17:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "C",
           "status": "onTime"
         }
       ]
@@ -302,6 +310,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-11-29T15:31:08.951988Z",
-  "busFetchedAtParis": "29.11.2026, 16:31:08"
+  "busFetchedAt": "2026-11-29T15:41:06.461752Z",
+  "busFetchedAtParis": "29.11.2026, 16:41:06"
 }
