@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "29.11.2026, 22:11:03",
+  "fetchedAtParis": "29.11.2026, 22:16:08",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -36,12 +36,12 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "22:15",
-          "to": "22:18",
+          "from": "22:18",
+          "to": "22:20",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
           "from": "22:30",
@@ -96,7 +96,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "22:21",
+          "from": "22:20",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -121,12 +121,12 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "22:15",
-          "to": "22:18",
+          "from": "22:18",
+          "to": "22:20",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
           "from": "22:30",
@@ -146,7 +146,7 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "22:13",
+          "from": "22:26",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -154,7 +154,7 @@
           "status": "onTime"
         },
         {
-          "from": "22:28",
+          "from": "22:47",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -221,7 +221,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "22:13",
+          "from": "22:32",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -229,7 +229,7 @@
           "status": "onTime"
         },
         {
-          "from": "22:32",
+          "from": "23:12",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -270,16 +270,16 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "22:11",
-          "to": "22:18",
+          "from": "22:25",
+          "to": "22:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "E",
+          "platform": "C",
           "status": "onTime"
         },
         {
-          "from": "22:25",
-          "to": "22:33",
+          "from": "22:40",
+          "to": "22:48",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "C",
@@ -292,12 +292,12 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "22:15",
-          "to": "22:18",
+          "from": "22:18",
+          "to": "22:20",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
           "from": "22:30",
@@ -310,6 +310,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-11-29T21:11:03.198246Z",
-  "busFetchedAtParis": "29.11.2026, 22:11:03"
+  "busFetchedAt": "2026-11-29T21:16:08.712320Z",
+  "busFetchedAtParis": "29.11.2026, 22:16:08"
 }
