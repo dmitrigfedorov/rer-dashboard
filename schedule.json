@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "29.11.2026, 17:21:02",
+  "fetchedAtParis": "29.11.2026, 17:26:02",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -104,7 +104,7 @@
           "status": "onTime"
         },
         {
-          "from": "17:48",
+          "from": "17:47",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -221,7 +221,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "17:23",
+          "from": "17:39",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -229,7 +229,7 @@
           "status": "onTime"
         },
         {
-          "from": "17:39",
+          "from": "18:11",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -270,19 +270,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "17:25",
-          "to": "17:33",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "D",
-          "status": "onTime"
-        },
-        {
           "from": "17:40",
           "to": "17:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "C",
+          "status": "onTime"
+        },
+        {
+          "from": "17:55",
+          "to": "18:03",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "D",
           "status": "onTime"
         }
       ]
@@ -310,6 +310,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-11-29T16:21:02.141322Z",
-  "busFetchedAtParis": "29.11.2026, 17:21:02"
+  "busFetchedAt": "2026-11-29T16:26:02.214765Z",
+  "busFetchedAtParis": "29.11.2026, 17:26:02"
 }
