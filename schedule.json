@@ -1,18 +1,10 @@
 {
-  "fetchedAtParis": "29.11.2026, 13:11:02",
+  "fetchedAtParis": "29.11.2026, 13:16:02",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
-        {
-          "from": "13:13",
-          "to": "13:15",
-          "train": "ZORA",
-          "destinationName": "Paris Austerlitz",
-          "platform": "2B",
-          "status": "onTime"
-        },
         {
           "from": "13:28",
           "to": "13:30",
@@ -28,6 +20,14 @@
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
+        },
+        {
+          "from": "13:58",
+          "to": "14:00",
+          "train": "ZORA",
+          "destinationName": "Paris Austerlitz",
+          "platform": "2B",
+          "status": "onTime"
         }
       ]
     },
@@ -36,7 +36,7 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "13:15",
+          "from": "13:16",
           "to": "13:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -71,16 +71,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "13:13",
-          "to": "13:15",
+          "from": "13:28",
+          "to": "13:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "13:28",
-          "to": "13:30",
+          "from": "13:43",
+          "to": "13:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -121,7 +121,7 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "13:15",
+          "from": "13:16",
           "to": "13:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -292,7 +292,7 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "13:15",
+          "from": "13:16",
           "to": "13:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
