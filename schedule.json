@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "29.11.2026, 06:36:01",
+  "fetchedAtParis": "29.11.2026, 06:41:01",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "06:44",
-          "to": "06:47",
+          "to": "06:46",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -22,7 +22,7 @@
           "status": "onTime"
         },
         {
-          "from": "07:13",
+          "from": "07:14",
           "to": "07:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
@@ -72,7 +72,7 @@
       "rows": [
         {
           "from": "06:44",
-          "to": "06:47",
+          "to": "06:46",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -138,7 +138,7 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "06:50",
+          "from": "06:49",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -163,7 +163,15 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "06:32",
+          "from": "06:57",
+          "to": "",
+          "train": "325",
+          "destinationName": "Église de Saint-Mandé",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "07:32",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -180,7 +188,15 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "06:35",
+          "from": "06:58",
+          "to": "",
+          "train": "125",
+          "destinationName": "Jean Le Galleu",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "07:16",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -195,16 +211,7 @@
       "line": "323",
       "title": "Molière",
       "destination": "Hôpital Jean Rostand",
-      "rows": [
-        {
-          "from": "06:52",
-          "to": "",
-          "train": "323",
-          "destinationName": "Hôpital Jean Rostand",
-          "platform": "",
-          "status": "onTime"
-        }
-      ]
+      "rows": []
     }
   ],
   "rerStations": [
@@ -238,19 +245,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "06:40",
-          "to": "06:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "06:55",
           "to": "07:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "07:10",
+          "to": "07:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "C",
           "status": "onTime"
         }
       ]
@@ -278,6 +285,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-11-29T05:31:02.585605Z",
-  "busFetchedAtParis": "29.11.2026, 06:31:02"
+  "busFetchedAt": "2026-11-29T05:41:01.979944Z",
+  "busFetchedAtParis": "29.11.2026, 06:41:01"
 }
