@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "29.11.2026, 05:51:02",
+  "fetchedAtParis": "29.11.2026, 05:56:01",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "05:58",
-          "to": "06:00",
+          "to": "06:01",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -72,7 +72,7 @@
       "rows": [
         {
           "from": "05:58",
-          "to": "06:00",
+          "to": "06:01",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -143,7 +143,16 @@
       "line": "125",
       "title": "Jean-Jacques Rousseau",
       "destination": "Jean Le Galleu",
-      "rows": []
+      "rows": [
+        {
+          "from": "06:32",
+          "to": "",
+          "train": "125",
+          "destinationName": "Jean Le Galleu",
+          "platform": "",
+          "status": "onTime"
+        }
+      ]
     },
     {
       "card": "bus-323",
@@ -185,19 +194,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "05:55",
-          "to": "06:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "D",
-          "status": "onTime"
-        },
-        {
           "from": "06:10",
           "to": "06:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "C",
+          "status": "onTime"
+        },
+        {
+          "from": "06:25",
+          "to": "06:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "D",
           "status": "onTime"
         }
       ]
@@ -225,6 +234,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-11-29T04:46:02.819947Z",
-  "busFetchedAtParis": "29.11.2026, 05:46:02"
+  "busFetchedAt": "2026-11-29T04:56:01.617797Z",
+  "busFetchedAtParis": "29.11.2026, 05:56:01"
 }
