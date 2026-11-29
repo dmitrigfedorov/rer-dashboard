@@ -1,19 +1,10 @@
 {
-  "fetchedAtParis": "29.11.2026, 23:56:02",
+  "fetchedAtParis": "30.11.2026, 00:01:02",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
       "destination": "Bibliothèque François-Mitterrand",
-      "rows": [
-        {
-          "from": "23:58",
-          "to": "00:00",
-          "train": "ZORA",
-          "destinationName": "Paris Austerlitz",
-          "platform": "2B",
-          "status": "onTime"
-        }
-      ]
+      "rows": []
     },
     {
       "title": "Bibliothèque François-Mitterrand",
@@ -37,16 +28,7 @@
       "line": "C",
       "title": "Ivry-sur-Seine",
       "destination": "Bibliothèque François-Mitterrand",
-      "rows": [
-        {
-          "from": "23:58",
-          "to": "00:00",
-          "train": "ZORA",
-          "destinationName": "Paris Austerlitz",
-          "platform": "2B",
-          "status": "onTime"
-        }
-      ]
+      "rows": []
     },
     {
       "card": "bus-quai",
@@ -64,7 +46,7 @@
           "status": "onTime"
         },
         {
-          "from": "00:24",
+          "from": "01:03",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -123,7 +105,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "23:58",
+          "from": "00:19",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -131,7 +113,7 @@
           "status": "onTime"
         },
         {
-          "from": "00:19",
+          "from": "00:44",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -148,7 +130,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "00:02",
+          "from": "00:03",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -172,14 +154,6 @@
       "title": "Molière",
       "destination": "Hôpital Jean Rostand",
       "rows": [
-        {
-          "from": "23:53",
-          "to": "",
-          "train": "323",
-          "destinationName": "Hôpital Jean Rostand",
-          "platform": "",
-          "status": "onTime"
-        },
         {
           "from": "00:12",
           "to": "",
@@ -246,6 +220,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-11-29T22:51:08.209694Z",
-  "busFetchedAtParis": "29.11.2026, 23:51:08"
+  "busFetchedAt": "2026-11-29T23:01:02.286929Z",
+  "busFetchedAtParis": "30.11.2026, 00:01:02"
 }
