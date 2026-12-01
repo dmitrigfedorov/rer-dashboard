@@ -1,18 +1,10 @@
 {
-  "fetchedAtParis": "01.12.2026, 05:31:07",
+  "fetchedAtParis": "01.12.2026, 05:36:03",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
-        {
-          "from": "05:32",
-          "to": "05:35",
-          "train": "GOTA",
-          "destinationName": "Montigny - Beauchamp",
-          "platform": "2B",
-          "status": "onTime"
-        },
         {
           "from": "05:44",
           "to": "05:47",
@@ -28,6 +20,14 @@
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
           "status": "onTime"
+        },
+        {
+          "from": "06:13",
+          "to": "06:15",
+          "train": "NORA",
+          "destinationName": "Pontoise",
+          "platform": "2B",
+          "status": "onTime"
         }
       ]
     },
@@ -35,14 +35,6 @@
       "title": "Bibliothèque François-Mitterrand",
       "destination": "Ivry-sur-Seine",
       "rows": [
-        {
-          "from": "05:32",
-          "to": "05:34",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "E",
-          "status": "onTime"
-        },
         {
           "from": "06:18",
           "to": "06:20",
@@ -52,8 +44,16 @@
           "status": "onTime"
         },
         {
-          "from": "06:46",
+          "from": "06:47",
           "to": "06:49",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "F",
+          "status": "onTime"
+        },
+        {
+          "from": "07:16",
+          "to": "07:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -71,18 +71,18 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "05:32",
-          "to": "05:35",
-          "train": "GOTA",
-          "destinationName": "Montigny - Beauchamp",
-          "platform": "2B",
-          "status": "onTime"
-        },
-        {
           "from": "05:44",
           "to": "05:47",
           "train": "NORA",
           "destinationName": "Pontoise",
+          "platform": "2B",
+          "status": "onTime"
+        },
+        {
+          "from": "05:58",
+          "to": "06:01",
+          "train": "GOTA",
+          "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
           "status": "onTime"
         }
@@ -113,16 +113,16 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "05:32",
-          "to": "05:34",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "E",
+          "from": "06:18",
+          "to": "06:20",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "F",
           "status": "onTime"
         },
         {
-          "from": "06:18",
-          "to": "06:20",
+          "from": "06:47",
+          "to": "06:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -226,7 +226,7 @@
       "title": "Pont de l'Alma",
       "rows": [
         {
-          "from": "06:02",
+          "from": "06:01",
           "to": "06:20",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -234,7 +234,7 @@
           "status": "onTime"
         },
         {
-          "from": "06:30",
+          "from": "06:31",
           "to": "06:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -256,7 +256,7 @@
           "status": "onTime"
         },
         {
-          "from": "06:32",
+          "from": "06:33",
           "to": "06:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -292,7 +292,7 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "06:10",
+          "from": "06:09",
           "to": "06:20",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -300,7 +300,7 @@
           "status": "onTime"
         },
         {
-          "from": "06:38",
+          "from": "06:39",
           "to": "06:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -336,16 +336,16 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "05:32",
-          "to": "05:34",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "E",
+          "from": "06:18",
+          "to": "06:20",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "F",
           "status": "onTime"
         },
         {
-          "from": "06:18",
-          "to": "06:20",
+          "from": "06:47",
+          "to": "06:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
