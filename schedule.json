@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "01.12.2026, 11:31:09",
+  "fetchedAtParis": "01.12.2026, 11:36:02",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "11:43",
-          "to": "11:46",
+          "to": "11:45",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -72,7 +72,7 @@
       "rows": [
         {
           "from": "11:43",
-          "to": "11:46",
+          "to": "11:45",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -250,18 +250,18 @@
       "title": "Pont de l'Alma",
       "rows": [
         {
-          "from": "11:31",
-          "to": "11:50",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "11:44",
           "to": "12:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "11:59",
+          "to": "12:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
@@ -272,18 +272,18 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "11:33",
-          "to": "11:50",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "11:46",
           "to": "12:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "3",
+          "status": "onTime"
+        },
+        {
+          "from": "12:01",
+          "to": "12:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "3",
           "status": "onTime"
         }
