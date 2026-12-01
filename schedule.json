@@ -1,13 +1,13 @@
 {
-  "fetchedAtParis": "01.12.2026, 05:01:03",
+  "fetchedAtParis": "01.12.2026, 05:06:04",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "05:14",
-          "to": "05:16",
+          "from": "05:13",
+          "to": "05:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -71,8 +71,8 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "05:14",
-          "to": "05:16",
+          "from": "05:13",
+          "to": "05:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -94,7 +94,16 @@
       "line": "325",
       "title": "Jean-Jacques Rousseau",
       "destination": "Émile Durkheim",
-      "rows": []
+      "rows": [
+        {
+          "from": "06:01",
+          "to": "",
+          "train": "325",
+          "destinationName": "Quai de la Gare",
+          "platform": "",
+          "status": "onTime"
+        }
+      ]
     },
     {
       "card": "rer-bfm",
@@ -310,6 +319,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-01T03:56:03.752584Z",
-  "busFetchedAtParis": "01.12.2026, 04:56:03"
+  "busFetchedAt": "2026-12-01T04:06:04.458702Z",
+  "busFetchedAtParis": "01.12.2026, 05:06:04"
 }
