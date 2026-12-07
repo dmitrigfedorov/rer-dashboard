@@ -56,9 +56,12 @@ def fetch(token, stop, now, line=LINE, max_visits=3):
         q=urllib.parse.urlencode({'MonitoringRef':stop,'LineRef':line})
         req=urllib.request.Request(API+'?'+q,headers={'apikey':token,'Accept':'application/json','User-Agent':'rer-dashboard/1.0'})
         with urllib.request.urlopen(req,timeout=25) as r: data=json.load(r)
+    if not isinstance(data,dict) or 'Siri' not in data:
+        raise RuntimeError(f'IDFM returned an invalid StopMonitoring payload for {stop} / {line}')
     delivery=data.get('Siri',{}).get('ServiceDelivery',{}).get('StopMonitoringDelivery',[])
     visits=[]
     for d in many(delivery): visits += many(d.get('MonitoredStopVisit'))
+    raw_visit_count=len(visits)
     rows=[]
     for v in visits:
         j=v.get('MonitoredVehicleJourney') or {}; c=j.get('MonitoredCall') or {}
@@ -68,6 +71,7 @@ def fetch(token, stop, now, line=LINE, max_visits=3):
         dep=dt(c.get('ExpectedDepartureTime') or c.get('AimedDepartureTime'))
         if not dep or dep < now-timedelta(minutes=1): continue
         rows.append({'dep':dep,'arr':dt(c.get('ExpectedArrivalTime')) or dep,'train':val(j.get('JourneyNote')),'dest':val(j.get('DestinationName')),'direction':val(j.get('DirectionName')),'display':val(j.get('DestinationDisplay')),'platform':val(c.get('DeparturePlatformName')),'status':val(c.get('DepartureStatus')),'journey_id':journey_id})
+    print(f'IDFM response {stop} / {line}: {raw_visit_count} monitored visits, {len(rows)} future departures')
     return sorted(rows,key=lambda x:x['dep'])
 def normalize(s):
     value=unicodedata.normalize('NFKD',s or '')
@@ -81,6 +85,7 @@ def bus_departures_from_visits(visits, headsign, destination_name=None, line='32
         if target not in labels: continue
         rows.append({'from':visit['dep'].astimezone(PARIS).strftime('%H:%M'),'to':'','train':line,'destinationName':destination_name or headsign,'platform':'','status':visit['status']})
         if len(rows)==3: break
+    print(f'BUS filter {line} / {headsign}: {len(visits)} visits, {len(rows)} matched departures')
     return rows
 
 def bus_departures(token, stop, headsign, now, destination_name=None):
@@ -105,6 +110,7 @@ def pair(a,b):
         key=tuple(row[k] for k in ('from','to','train','destinationName'))
         if key not in seen: result.append(row); seen.add(key)
         if len(result)==3: break
+    print(f'RER pairing: Ivry visits={len(a)}, destination visits={len(b)}, paired departures={len(result)}')
     return result
 def main():
     token=os.environ.get('IDFM_API_TOKEN')
@@ -127,7 +133,11 @@ def main():
                 print(f'RER station refresh failed for {station_name}; retaining last available rows: {e}',file=sys.stderr)
                 rer_station_rows[station_id]=old_rer_stations.get(station_id,{}).get('rows',[])
                 continue
-        rer_station_rows[station_id]=pair(station_visits,data[0])[:2]
+        station_rows=pair(station_visits,data[0])[:2]
+        if not station_rows:
+            station_rows=old_rer_stations.get(station_id,{}).get('rows',[])
+            if station_rows: print(f'RER station {station_name}: empty response; retaining {len(station_rows)} cached rows',file=sys.stderr)
+        rer_station_rows[station_id]=station_rows
     rer_stations=[{'id':station_id,'title':station_name,'rows':rer_station_rows.get(station_id,[])} for station_id,station_name,_ in RER_STATIONS]
 
     old_cards={c.get('card'):c for c in previous.get('cards',[]) if c.get('mode')=='bus'}
@@ -165,6 +175,11 @@ def main():
             print('BUS 323 refresh failed; retaining the last available data: '+str(e),file=sys.stderr)
             bus_323=old_cards.get('bus-323',{}).get('rows',[])
             bus_complete=False
+        bus_groups=[('325 Quai',bus_quai),('325 Vincennes',bus_vincennes),('325 Église',bus_eglise),('125',bus_125),('323',bus_323)]
+        empty_groups=[name for name,rows in bus_groups if not rows]
+        if bus_complete and empty_groups:
+            bus_complete=False
+            print('BUS response incomplete (no matched departures for: '+', '.join(empty_groups)+'); keeping the previous successful BUS refresh time.',file=sys.stderr)
         if bus_complete:
             bus_updated=now
             print('Refreshed BUS 325, 125 and 323 data.')
@@ -186,7 +201,22 @@ def main():
         {'card':'bus-125','mode':'bus','line':'125','title':'Jean-Jacques Rousseau','destination':'Jean Le Galleu','rows':bus_125},
         {'card':'bus-323','mode':'bus','line':'323','title':'Molière','destination':'Hôpital Jean Rostand','rows':bus_323}
     ]
+    fresh_row_count=sum(len(c['rows']) for c in cards)
+    stale_data=False
+    previous_cards={c.get('card'):c for c in previous.get('cards',[]) if c.get('card')}
+    for card in cards:
+        if card['rows']: continue
+        cached_rows=previous_cards.get(card['card'],{}).get('rows',[])
+        if cached_rows:
+            card['rows']=cached_rows
+            stale_data=True
+            print(f"{card['card']}: empty IDFM result; retaining {len(cached_rows)} cached rows",file=sys.stderr)
+    directions[0]['rows']=next(c['rows'] for c in cards if c['card']=='rer-ivry')
+    directions[1]['rows']=next(c['rows'] for c in cards if c['card']=='rer-bfm')
     stamp=now.astimezone(PARIS).strftime('%d.%m.%Y, %H:%M:%S')
+    if stale_data or fresh_row_count==0:
+        stamp=previous.get('fetchedAtParis','')
+        print(f'Schedule not fully refreshed; preserving last-good timestamp {stamp or "(none)"}.',file=sys.stderr)
     out={'fetchedAtParis':stamp,'directions':directions,'cards':cards,'rerStations':rer_stations,'busFetchedAt':bus_updated.isoformat().replace('+00:00','Z') if bus_updated else None,'busFetchedAtParis':bus_updated.astimezone(PARIS).strftime('%d.%m.%Y, %H:%M:%S') if bus_updated else None}
     schedule_path.write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
     print('Updated schedule.json at '+stamp+' Paris time')
