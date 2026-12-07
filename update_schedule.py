@@ -41,8 +41,9 @@ def dt(v):
     if x.tzinfo is None: x=x.replace(tzinfo=timezone.utc)
     return x.astimezone(timezone.utc)
 def fetch(token, stop, now, line=LINE, max_visits=3):
-    q=urllib.parse.urlencode({'MonitoringRef':stop,'LineRef':line,'MaximumStopVisits':max_visits})
-    req=urllib.request.Request(API+'?'+q,headers={'apikey':token,'Accept':'application/json','User-Agent':'rer-dashboard/1.0'})
+    endpoint=API+'/'+urllib.parse.quote(stop,safe=':')
+    q=urllib.parse.urlencode({'LineRef':line,'MaximumStopVisits':max_visits})
+    req=urllib.request.Request(endpoint+'?'+q,headers={'apikey':token,'Accept':'application/json','User-Agent':'rer-dashboard/1.0'})
     try:
         with urllib.request.urlopen(req,timeout=25) as r: data=json.load(r)
     except urllib.error.HTTPError as e:
@@ -53,8 +54,8 @@ def fetch(token, stop, now, line=LINE, max_visits=3):
             suffix = f' ({detail})' if detail else ''
             raise RuntimeError('IDFM daily request quota reached (HTTP 429)'+suffix) from e
         if e.code != 400: raise
-        q=urllib.parse.urlencode({'MonitoringRef':stop,'LineRef':line})
-        req=urllib.request.Request(API+'?'+q,headers={'apikey':token,'Accept':'application/json','User-Agent':'rer-dashboard/1.0'})
+        q=urllib.parse.urlencode({'LineRef':line})
+        req=urllib.request.Request(endpoint+'?'+q,headers={'apikey':token,'Accept':'application/json','User-Agent':'rer-dashboard/1.0'})
         with urllib.request.urlopen(req,timeout=25) as r: data=json.load(r)
     if not isinstance(data,dict) or 'Siri' not in data:
         raise RuntimeError(f'IDFM returned an invalid StopMonitoring payload for {stop} / {line}')
