@@ -41,9 +41,9 @@ def dt(v):
     if x.tzinfo is None: x=x.replace(tzinfo=timezone.utc)
     return x.astimezone(timezone.utc)
 def fetch(token, stop, now, line=LINE, max_visits=3):
-    endpoint=API+'/'+urllib.parse.quote(stop,safe='')
-    q=urllib.parse.urlencode({'LineRef':line,'MaximumStopVisits':max_visits})
-    req=urllib.request.Request(endpoint+'?'+q,headers={'apikey':token,'Accept':'application/json','User-Agent':'rer-dashboard/1.0'})
+    headers={'apikey':token,'Accept':'application/json','User-Agent':'rer-dashboard/1.0'}
+    q=urllib.parse.urlencode({'MonitoringRef':stop,'LineRef':line,'MaximumStopVisits':max_visits})
+    req=urllib.request.Request(API+'?'+q,headers=headers)
     try:
         with urllib.request.urlopen(req,timeout=25) as r: data=json.load(r)
     except urllib.error.HTTPError as e:
@@ -54,8 +54,8 @@ def fetch(token, stop, now, line=LINE, max_visits=3):
             suffix = f' ({detail})' if detail else ''
             raise RuntimeError('IDFM daily request quota reached (HTTP 429)'+suffix) from e
         if e.code != 400: raise
-        q=urllib.parse.urlencode({'LineRef':line})
-        req=urllib.request.Request(endpoint+'?'+q,headers={'apikey':token,'Accept':'application/json','User-Agent':'rer-dashboard/1.0'})
+        q=urllib.parse.urlencode({'MonitoringRef':stop,'LineRef':line})
+        req=urllib.request.Request(API+'?'+q,headers=headers)
         with urllib.request.urlopen(req,timeout=25) as r: data=json.load(r)
     if not isinstance(data,dict) or 'Siri' not in data:
         raise RuntimeError(f'IDFM returned an invalid StopMonitoring payload for {stop} / {line}')
@@ -63,6 +63,25 @@ def fetch(token, stop, now, line=LINE, max_visits=3):
     visits=[]
     for d in many(delivery): visits += many(d.get('MonitoredStopVisit'))
     raw_visit_count=len(visits)
+    used_unfiltered=False
+    if not visits and line:
+        q=urllib.parse.urlencode({'MonitoringRef':stop})
+        req=urllib.request.Request(API+'?'+q,headers=headers)
+        try:
+            with urllib.request.urlopen(req,timeout=25) as r: fallback_data=json.load(r)
+            fallback_delivery=fallback_data.get('Siri',{}).get('ServiceDelivery',{}).get('StopMonitoringDelivery',[])
+            fallback_visits=[]
+            for d in many(fallback_delivery): fallback_visits += many(d.get('MonitoredStopVisit'))
+            if fallback_visits:
+                visits=fallback_visits
+                used_unfiltered=True
+                print(f'IDFM fallback without LineRef {stop}: {len(visits)} monitored visits')
+        except Exception as e:
+            print(f'IDFM unfiltered diagnostic failed for {stop}: {e}',file=sys.stderr)
+    if used_unfiltered and line:
+        matching=[v for v in visits if val((v.get('MonitoredVehicleJourney') or {}).get('LineRef'))==line]
+        print(f'IDFM unfiltered line check {stop}: {len(matching)} match {line}; sample lines='+','.join(dict.fromkeys(val((v.get('MonitoredVehicleJourney') or {}).get('LineRef')) for v in visits[:5])))
+        visits=matching
     rows=[]
     for v in visits:
         j=v.get('MonitoredVehicleJourney') or {}; c=j.get('MonitoredCall') or {}
