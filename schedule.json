@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "07.12.2026, 16:01:08",
+  "fetchedAtParis": "07.12.2026, 16:06:04",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -28,20 +28,20 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "16:01",
-          "to": "16:04",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
-          "status": "onTime"
-        },
-        {
           "from": "16:15",
           "to": "16:17",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
           "status": "onTime"
+        },
+        {
+          "from": "16:30",
+          "to": "16:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "F",
+          "status": "cancelled"
         }
       ]
     }
@@ -105,20 +105,20 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "16:01",
-          "to": "16:04",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
-          "status": "onTime"
-        },
-        {
           "from": "16:15",
           "to": "16:17",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
           "status": "onTime"
+        },
+        {
+          "from": "16:30",
+          "to": "16:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "F",
+          "status": "cancelled"
         }
       ]
     },
@@ -259,7 +259,7 @@
           "status": "cancelled"
         },
         {
-          "from": "16:32",
+          "from": "16:33",
           "to": "16:51",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -273,20 +273,20 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "16:01",
-          "to": "16:17",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "16:17",
           "to": "16:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
           "status": "cancelled"
+        },
+        {
+          "from": "16:35",
+          "to": "16:51",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "3",
+          "status": "onTime"
         }
       ]
     },
@@ -295,20 +295,20 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "16:04",
-          "to": "16:17",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "16:19",
           "to": "16:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
           "status": "cancelled"
+        },
+        {
+          "from": "16:37",
+          "to": "16:51",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "3",
+          "status": "onTime"
         }
       ]
     },
@@ -339,7 +339,7 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "16:12",
+          "from": "16:11",
           "to": "16:17",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -361,20 +361,20 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "16:01",
-          "to": "16:04",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
-          "status": "onTime"
-        },
-        {
           "from": "16:15",
           "to": "16:17",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
           "status": "onTime"
+        },
+        {
+          "from": "16:30",
+          "to": "16:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "F",
+          "status": "cancelled"
         }
       ]
     }
