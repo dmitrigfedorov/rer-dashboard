@@ -118,6 +118,7 @@ def main():
     now=datetime.now(timezone.utc)
     schedule_path=Path(__file__).with_name('schedule.json')
     previous=prior_schedule(schedule_path)
+    stale_data=False
     data=[fetch(token,s,now,max_visits=RER_MAX_STOP_VISITS) for _,s in STATIONS]
     directions=[{'title':STATIONS[0][0],'destination':STATIONS[1][0],'rows':pair(data[0],data[1])},{'title':STATIONS[1][0],'destination':STATIONS[0][0],'rows':pair(data[1],data[0])}]
 
@@ -132,11 +133,14 @@ def main():
             except Exception as e:
                 print(f'RER station refresh failed for {station_name}; retaining last available rows: {e}',file=sys.stderr)
                 rer_station_rows[station_id]=old_rer_stations.get(station_id,{}).get('rows',[])
+                stale_data=stale_data or bool(rer_station_rows[station_id])
                 continue
         station_rows=pair(station_visits,data[0])[:2]
         if not station_rows:
             station_rows=old_rer_stations.get(station_id,{}).get('rows',[])
-            if station_rows: print(f'RER station {station_name}: empty response; retaining {len(station_rows)} cached rows',file=sys.stderr)
+            if station_rows:
+                stale_data=True
+                print(f'RER station {station_name}: empty response; retaining {len(station_rows)} cached rows',file=sys.stderr)
         rer_station_rows[station_id]=station_rows
     rer_stations=[{'id':station_id,'title':station_name,'rows':rer_station_rows.get(station_id,[])} for station_id,station_name,_ in RER_STATIONS]
 
@@ -152,12 +156,14 @@ def main():
             print('BUS 325 refresh failed; retaining the last available BUS 325 data: '+str(e),file=sys.stderr)
             bus_quai=old_cards.get('bus-quai',{}).get('rows',[])
             bus_eglise=old_cards.get('bus-eglise',{}).get('rows',[])
+            stale_data=stale_data or bool(bus_quai or bus_eglise)
             bus_complete=False
         try:
             bus_vincennes=bus_departures(token,BUS_STOPS['vincennes'],'Château de Vincennes',now)
         except Exception as e:
             print('BUS 325 Vincennes refresh failed; retaining the last available data: '+str(e),file=sys.stderr)
             bus_vincennes=old_cards.get('bus-vincennes',{}).get('rows',[])
+            stale_data=stale_data or bool(bus_vincennes)
             bus_complete=False
         try:
             bus125_visits=fetch(token,BUS_STOPS['quai'],now,BUS125_LINE)
@@ -166,6 +172,7 @@ def main():
         except Exception as e:
             print('BUS 125 refresh failed; retaining the last available data: '+str(e),file=sys.stderr)
             bus_125=old_cards.get('bus-125',{}).get('rows',[])
+            stale_data=stale_data or bool(bus_125)
             bus_complete=False
         try:
             bus323_visits=fetch(token,BUS_STOPS['moliere'],now,BUS323_LINE)
@@ -174,6 +181,7 @@ def main():
         except Exception as e:
             print('BUS 323 refresh failed; retaining the last available data: '+str(e),file=sys.stderr)
             bus_323=old_cards.get('bus-323',{}).get('rows',[])
+            stale_data=stale_data or bool(bus_323)
             bus_complete=False
         bus_groups=[('325 Quai',bus_quai),('325 Vincennes',bus_vincennes),('325 Église',bus_eglise),('125',bus_125),('323',bus_323)]
         empty_groups=[name for name,rows in bus_groups if not rows]
@@ -183,8 +191,7 @@ def main():
         if bus_complete:
             bus_updated=now
             print('Refreshed BUS 325, 125 and 323 data.')
-        elif bus_updated is None:
-            bus_updated=now
+
     else:
         bus_quai=old_cards.get('bus-quai',{}).get('rows',[])
         bus_vincennes=old_cards.get('bus-vincennes',{}).get('rows',[])
@@ -202,7 +209,6 @@ def main():
         {'card':'bus-323','mode':'bus','line':'323','title':'Molière','destination':'Hôpital Jean Rostand','rows':bus_323}
     ]
     fresh_row_count=sum(len(c['rows']) for c in cards)
-    stale_data=False
     previous_cards={c.get('card'):c for c in previous.get('cards',[]) if c.get('card')}
     for card in cards:
         if card['rows']: continue
