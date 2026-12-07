@@ -41,7 +41,7 @@ def dt(v):
     if x.tzinfo is None: x=x.replace(tzinfo=timezone.utc)
     return x.astimezone(timezone.utc)
 def fetch(token, stop, now, line=LINE, max_visits=3):
-    endpoint=API+'/'+urllib.parse.quote(stop,safe=':')
+    endpoint=API+'/'+urllib.parse.quote(stop,safe='')
     q=urllib.parse.urlencode({'LineRef':line,'MaximumStopVisits':max_visits})
     req=urllib.request.Request(endpoint+'?'+q,headers={'apikey':token,'Accept':'application/json','User-Agent':'rer-dashboard/1.0'})
     try:
