@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "07.12.2026, 19:36:06",
+  "fetchedAtParis": "07.12.2026, 19:41:05",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -237,7 +237,7 @@
           "status": "cancelled"
         },
         {
-          "from": "19:57",
+          "from": "19:58",
           "to": "20:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -273,20 +273,20 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "19:35",
-          "to": "19:52",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "19:47",
           "to": "20:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
           "status": "cancelled"
+        },
+        {
+          "from": "20:02",
+          "to": "20:19",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "3",
+          "status": "onTime"
         }
       ]
     },
@@ -295,20 +295,20 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "19:38",
-          "to": "19:52",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "19:49",
           "to": "20:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
           "status": "cancelled"
+        },
+        {
+          "from": "20:05",
+          "to": "20:19",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "3",
+          "status": "onTime"
         }
       ]
     },
