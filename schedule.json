@@ -6,18 +6,18 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "08:50",
-          "to": "08:53",
-          "train": "LULU",
-          "destinationName": "Invalides",
+          "from": "08:57",
+          "to": "08:59",
+          "train": "GOTA",
+          "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "08:56",
-          "to": "08:59",
-          "train": "GOTA",
-          "destinationName": "Montigny - Beauchamp",
+          "from": "09:09",
+          "to": "09:12",
+          "train": "LULU",
+          "destinationName": "Invalides",
           "platform": "2B",
           "status": "onTime"
         }
@@ -55,18 +55,18 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "08:50",
-          "to": "08:53",
-          "train": "LULU",
-          "destinationName": "Invalides",
+          "from": "08:57",
+          "to": "08:59",
+          "train": "GOTA",
+          "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "08:56",
-          "to": "08:59",
-          "train": "GOTA",
-          "destinationName": "Montigny - Beauchamp",
+          "from": "09:09",
+          "to": "09:12",
+          "train": "LULU",
+          "destinationName": "Invalides",
           "platform": "2B",
           "status": "onTime"
         }
@@ -235,18 +235,18 @@
       "title": "Pont de l'Alma",
       "rows": [
         {
-          "from": "08:55",
-          "to": "09:14",
-          "train": "JUNE",
-          "destinationName": "Juvisy",
+          "from": "09:02",
+          "to": "09:21",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "09:03",
-          "to": "09:22",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "from": "09:16",
+          "to": "09:35",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         }
@@ -265,8 +265,8 @@
           "status": "onTime"
         },
         {
-          "from": "09:05",
-          "to": "09:22",
+          "from": "09:04",
+          "to": "09:21",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
@@ -279,7 +279,7 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "09:00",
+          "from": "09:01",
           "to": "09:14",
           "train": "JUNE",
           "destinationName": "Juvisy",
@@ -287,8 +287,8 @@
           "status": "onTime"
         },
         {
-          "from": "09:08",
-          "to": "09:22",
+          "from": "09:07",
+          "to": "09:21",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
@@ -301,18 +301,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "08:52",
-          "to": "09:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "09:03",
           "to": "09:14",
           "train": "JUNE",
           "destinationName": "Juvisy",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "09:10",
+          "to": "09:21",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
@@ -323,18 +323,18 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "08:52",
-          "to": "08:58",
-          "train": "JUNE",
-          "destinationName": "Juvisy",
-          "platform": "E",
-          "status": "cancelled"
-        },
-        {
           "from": "08:56",
           "to": "09:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "09:08",
+          "to": "09:14",
+          "train": "JUNE",
+          "destinationName": "Juvisy",
           "platform": "D",
           "status": "onTime"
         }
