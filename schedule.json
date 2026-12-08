@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "08.12.2026, 12:21:02",
+  "fetchedAtParis": "08.12.2026, 12:26:01",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -295,18 +295,18 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "12:22",
-          "to": "12:35",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "12:33",
           "to": "12:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
+          "platform": "3",
+          "status": "onTime"
+        },
+        {
+          "from": "12:49",
+          "to": "13:03",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
           "status": "onTime"
         }
@@ -317,7 +317,7 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "12:25",
+          "from": "12:26",
           "to": "12:35",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
@@ -339,7 +339,7 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "12:29",
+          "from": "12:30",
           "to": "12:35",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
