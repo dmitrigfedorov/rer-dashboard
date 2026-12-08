@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "08.12.2026, 15:46:03",
+  "fetchedAtParis": "08.12.2026, 15:51:02",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -14,12 +14,12 @@
           "status": "onTime"
         },
         {
-          "from": "16:17",
-          "to": "16:20",
+          "from": "16:18",
+          "to": "16:21",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
-          "status": "delayed"
+          "status": "onTime"
         }
       ]
     },
@@ -63,12 +63,12 @@
           "status": "onTime"
         },
         {
-          "from": "16:17",
-          "to": "16:20",
+          "from": "16:18",
+          "to": "16:21",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
-          "status": "delayed"
+          "status": "onTime"
         }
       ]
     },
@@ -237,7 +237,7 @@
           "status": "onTime"
         },
         {
-          "from": "16:12",
+          "from": "16:13",
           "to": "16:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
@@ -273,18 +273,18 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "15:47",
-          "to": "16:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "16:01",
           "to": "16:17",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
+          "platform": "3",
+          "status": "onTime"
+        },
+        {
+          "from": "16:17",
+          "to": "16:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
           "status": "onTime"
         }
@@ -295,18 +295,18 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "15:49",
-          "to": "16:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "16:03",
           "to": "16:17",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
+          "platform": "3",
+          "status": "onTime"
+        },
+        {
+          "from": "16:20",
+          "to": "16:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
           "status": "onTime"
         }
