@@ -1,18 +1,10 @@
 {
-  "fetchedAtParis": "09.12.2026, 05:46:05",
+  "fetchedAtParis": "09.12.2026, 05:51:02",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
-        {
-          "from": "05:46",
-          "to": "05:49",
-          "train": "NORA",
-          "destinationName": "Pontoise",
-          "platform": "2B",
-          "status": "onTime"
-        },
         {
           "from": "05:58",
           "to": "06:01",
@@ -20,6 +12,14 @@
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
           "status": "onTime"
+        },
+        {
+          "from": "06:19",
+          "to": "06:21",
+          "train": "NORA",
+          "destinationName": "Pontoise",
+          "platform": "2B",
+          "status": "cancelled"
         }
       ]
     },
@@ -28,8 +28,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "06:17",
-          "to": "06:19",
+          "from": "06:16",
+          "to": "06:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -55,20 +55,20 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "05:46",
-          "to": "05:49",
-          "train": "NORA",
-          "destinationName": "Pontoise",
-          "platform": "2B",
-          "status": "onTime"
-        },
-        {
           "from": "05:58",
           "to": "06:01",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
           "status": "onTime"
+        },
+        {
+          "from": "06:19",
+          "to": "06:21",
+          "train": "NORA",
+          "destinationName": "Pontoise",
+          "platform": "2B",
+          "status": "cancelled"
         }
       ]
     },
@@ -97,8 +97,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "06:17",
-          "to": "06:19",
+          "from": "06:16",
+          "to": "06:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -222,14 +222,14 @@
       "rows": [
         {
           "from": "05:58",
-          "to": "06:19",
+          "to": "06:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "06:29",
+          "from": "06:28",
           "to": "06:50",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -244,14 +244,14 @@
       "rows": [
         {
           "from": "06:00",
-          "to": "06:19",
+          "to": "06:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "06:31",
+          "from": "06:30",
           "to": "06:50",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -265,15 +265,15 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "06:03",
-          "to": "06:19",
+          "from": "06:02",
+          "to": "06:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
           "status": "onTime"
         },
         {
-          "from": "06:33",
+          "from": "06:32",
           "to": "06:50",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -287,8 +287,8 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "06:05",
-          "to": "06:19",
+          "from": "06:04",
+          "to": "06:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
@@ -310,7 +310,7 @@
       "rows": [
         {
           "from": "06:08",
-          "to": "06:19",
+          "to": "06:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
@@ -331,8 +331,8 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "06:13",
-          "to": "06:19",
+          "from": "06:12",
+          "to": "06:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "D",
@@ -353,8 +353,8 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "06:17",
-          "to": "06:19",
+          "from": "06:16",
+          "to": "06:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
