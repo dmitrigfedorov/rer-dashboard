@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "10.12.2026, 12:06:10",
+  "fetchedAtParis": "10.12.2026, 12:11:02",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -281,7 +281,7 @@
           "status": "onTime"
         },
         {
-          "from": "12:33",
+          "from": "12:32",
           "to": "12:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -317,18 +317,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "12:08",
-          "to": "12:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "12:23",
           "to": "12:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "12:37",
+          "to": "12:49",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
