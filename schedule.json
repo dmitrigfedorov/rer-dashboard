@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "10.12.2026, 07:51:03",
+  "fetchedAtParis": "10.12.2026, 07:56:03",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -14,8 +14,8 @@
           "status": "onTime"
         },
         {
-          "from": "08:09",
-          "to": "08:11",
+          "from": "08:10",
+          "to": "08:12",
           "train": "ZANI",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -29,7 +29,7 @@
       "rows": [
         {
           "from": "07:56",
-          "to": "07:58",
+          "to": "07:56",
           "train": "JUNE",
           "destinationName": "Juvisy",
           "platform": "E",
@@ -63,8 +63,8 @@
           "status": "onTime"
         },
         {
-          "from": "08:09",
-          "to": "08:11",
+          "from": "08:10",
+          "to": "08:12",
           "train": "ZANI",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -106,7 +106,7 @@
       "rows": [
         {
           "from": "07:56",
-          "to": "07:58",
+          "to": "07:56",
           "train": "JUNE",
           "destinationName": "Juvisy",
           "platform": "E",
@@ -229,18 +229,18 @@
       "title": "Champ de Mars - Tour Eiffel",
       "rows": [
         {
-          "from": "07:52",
-          "to": "08:13",
-          "train": "JUNE",
-          "destinationName": "Juvisy",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "07:58",
           "to": "08:20",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "08:07",
+          "to": "08:28",
+          "train": "JUNE",
+          "destinationName": "Juvisy",
           "platform": "1",
           "status": "onTime"
         }
@@ -251,18 +251,18 @@
       "title": "Pont de l'Alma",
       "rows": [
         {
-          "from": "07:54",
-          "to": "08:13",
-          "train": "JUNE",
-          "destinationName": "Juvisy",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "08:00",
           "to": "08:20",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "08:09",
+          "to": "08:28",
+          "train": "JUNE",
+          "destinationName": "Juvisy",
           "platform": "1",
           "status": "onTime"
         }
@@ -339,18 +339,18 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "07:52",
-          "to": "07:58",
+          "from": "08:07",
+          "to": "08:13",
           "train": "JUNE",
           "destinationName": "Juvisy",
           "platform": "E",
           "status": "onTime"
         },
         {
-          "from": "07:56",
-          "to": "08:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "from": "08:13",
+          "to": "08:20",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "D",
           "status": "onTime"
         }
@@ -362,7 +362,7 @@
       "rows": [
         {
           "from": "07:56",
-          "to": "07:58",
+          "to": "07:56",
           "train": "JUNE",
           "destinationName": "Juvisy",
           "platform": "E",
