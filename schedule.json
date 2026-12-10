@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "10.12.2026, 16:31:35",
+  "fetchedAtParis": "10.12.2026, 16:36:03",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "16:44",
-          "to": "16:47",
+          "to": "16:46",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -56,7 +56,7 @@
       "rows": [
         {
           "from": "16:44",
-          "to": "16:47",
+          "to": "16:46",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -273,19 +273,19 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "16:32",
-          "to": "16:49",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "16:38",
           "to": "16:54",
           "train": "BOBA",
           "destinationName": "Brétigny",
           "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "16:47",
+          "to": "17:03",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "3",
           "status": "onTime"
         }
       ]
@@ -295,19 +295,19 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "16:34",
-          "to": "16:49",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "16:40",
           "to": "16:54",
           "train": "BOBA",
           "destinationName": "Brétigny",
           "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "16:49",
+          "to": "17:03",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "3",
           "status": "onTime"
         }
       ]
