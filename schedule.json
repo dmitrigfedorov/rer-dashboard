@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "11.12.2026, 20:21:03",
+  "fetchedAtParis": "11.12.2026, 20:26:03",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -15,7 +15,7 @@
         },
         {
           "from": "20:43",
-          "to": "20:45",
+          "to": "20:46",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -64,7 +64,7 @@
         },
         {
           "from": "20:43",
-          "to": "20:45",
+          "to": "20:46",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "20:21",
+          "from": "20:44",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -130,7 +130,7 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "20:24",
+          "from": "20:37",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -138,7 +138,7 @@
           "status": "onTime"
         },
         {
-          "from": "20:37",
+          "from": "20:45",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -155,7 +155,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "20:25",
+          "from": "20:26",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "20:34",
+          "from": "20:30",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -205,7 +205,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "20:21",
+          "from": "20:32",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -213,7 +213,7 @@
           "status": "onTime"
         },
         {
-          "from": "20:32",
+          "from": "20:46",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -237,8 +237,8 @@
           "status": "onTime"
         },
         {
-          "from": "20:45",
-          "to": "21:05",
+          "from": "20:44",
+          "to": "21:04",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
@@ -259,8 +259,8 @@
           "status": "onTime"
         },
         {
-          "from": "20:47",
-          "to": "21:05",
+          "from": "20:46",
+          "to": "21:04",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
@@ -282,7 +282,7 @@
         },
         {
           "from": "20:49",
-          "to": "21:05",
+          "to": "21:04",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
@@ -303,8 +303,8 @@
           "status": "onTime"
         },
         {
-          "from": "20:52",
-          "to": "21:05",
+          "from": "20:51",
+          "to": "21:04",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
@@ -317,18 +317,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "20:23",
-          "to": "20:33",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "20:38",
           "to": "20:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "20:54",
+          "to": "21:04",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         }
@@ -379,6 +379,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-11T19:21:03.331073Z",
-  "busFetchedAtParis": "11.12.2026, 20:21:03"
+  "busFetchedAt": "2026-12-11T19:26:03.835576Z",
+  "busFetchedAtParis": "11.12.2026, 20:26:03"
 }
