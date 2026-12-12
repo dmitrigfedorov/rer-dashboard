@@ -6,7 +6,7 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "08:28",
+          "from": "08:29",
           "to": "08:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
@@ -15,7 +15,7 @@
         },
         {
           "from": "08:43",
-          "to": "08:46",
+          "to": "08:47",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -55,7 +55,7 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "08:28",
+          "from": "08:29",
           "to": "08:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
@@ -64,7 +64,7 @@
         },
         {
           "from": "08:43",
-          "to": "08:46",
+          "to": "08:47",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -299,19 +299,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "08:25",
-          "to": "08:33",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "08:40",
           "to": "08:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "08:55",
+          "to": "09:03",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "C",
           "status": "onTime"
         }
       ]
