@@ -299,20 +299,20 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "07:10",
-          "to": "07:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "D",
-          "status": "onTime"
-        },
-        {
           "from": "07:25",
           "to": "07:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "C",
           "status": "cancelled"
+        },
+        {
+          "from": "07:40",
+          "to": "07:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "D",
+          "status": "onTime"
         }
       ]
     },
