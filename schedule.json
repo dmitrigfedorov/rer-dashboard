@@ -14,8 +14,8 @@
           "status": "onTime"
         },
         {
-          "from": "18:58",
-          "to": "19:00",
+          "from": "18:59",
+          "to": "19:01",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -63,8 +63,8 @@
           "status": "onTime"
         },
         {
-          "from": "18:58",
-          "to": "19:00",
+          "from": "18:59",
+          "to": "19:01",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -299,20 +299,20 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "18:40",
-          "to": "18:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "D",
-          "status": "onTime"
-        },
-        {
           "from": "18:55",
           "to": "19:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "C",
           "status": "cancelled"
+        },
+        {
+          "from": "19:10",
+          "to": "19:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "D",
+          "status": "onTime"
         }
       ]
     },
