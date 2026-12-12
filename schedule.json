@@ -6,20 +6,20 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "20:14",
-          "to": "20:16",
+          "from": "20:28",
+          "to": "20:31",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "20:28",
-          "to": "20:30",
+          "from": "20:43",
+          "to": "20:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
-          "status": "onTime"
+          "status": "cancelled"
         }
       ]
     },
@@ -55,20 +55,20 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "20:14",
-          "to": "20:16",
+          "from": "20:28",
+          "to": "20:31",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "20:28",
-          "to": "20:30",
+          "from": "20:43",
+          "to": "20:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
-          "status": "onTime"
+          "status": "cancelled"
         }
       ]
     },
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "20:18",
+          "from": "20:36",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "20:33",
+          "from": "20:47",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -188,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "20:28",
+          "from": "20:31",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -339,6 +339,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-12T19:11:04.536758Z",
-  "busFetchedAtParis": "12.12.2026, 20:11:04"
+  "busFetchedAt": "2026-12-12T19:16:07.367528Z",
+  "busFetchedAtParis": "12.12.2026, 20:16:07"
 }
