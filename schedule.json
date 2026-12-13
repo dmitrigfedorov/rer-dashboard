@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "16:06",
+          "from": "16:07",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -155,7 +155,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "15:36",
+          "from": "15:43",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -163,7 +163,7 @@
           "status": "onTime"
         },
         {
-          "from": "15:45",
+          "from": "15:56",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "15:51",
+          "from": "15:55",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -206,6 +206,14 @@
       "rows": [
         {
           "from": "15:47",
+          "to": "",
+          "train": "323",
+          "destinationName": "Hôpital Jean Rostand",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "16:03",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -291,19 +299,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "15:40",
-          "to": "15:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "15:55",
           "to": "16:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "16:10",
+          "to": "16:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "C",
           "status": "onTime"
         }
       ]
@@ -331,6 +339,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-13T14:36:01.888390Z",
-  "busFetchedAtParis": "13.12.2026, 15:36:01"
+  "busFetchedAt": "2026-12-13T14:41:02.876648Z",
+  "busFetchedAtParis": "13.12.2026, 15:41:02"
 }
