@@ -6,16 +6,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "05:13",
-          "to": "05:15",
+          "from": "05:28",
+          "to": "05:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "05:28",
-          "to": "05:30",
+          "from": "05:44",
+          "to": "05:46",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -33,7 +33,7 @@
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
           "from": "05:31",
@@ -55,16 +55,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "05:13",
-          "to": "05:15",
+          "from": "05:28",
+          "to": "05:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "05:28",
-          "to": "05:30",
+          "from": "05:44",
+          "to": "05:46",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -102,7 +102,7 @@
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
           "from": "05:31",
@@ -259,19 +259,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "05:11",
-          "to": "05:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "B",
-          "status": "onTime"
-        },
-        {
           "from": "05:27",
           "to": "05:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "B",
+          "status": "onTime"
+        },
+        {
+          "from": "05:40",
+          "to": "05:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "C",
           "status": "onTime"
         }
       ]
@@ -286,7 +286,7 @@
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
           "from": "05:31",
