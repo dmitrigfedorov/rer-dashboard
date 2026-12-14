@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "14.12.2026, 09:36:02",
+  "fetchedAtParis": "14.12.2026, 09:41:03",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "09:43",
-          "to": "09:46",
+          "to": "09:45",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -56,7 +56,7 @@
       "rows": [
         {
           "from": "09:43",
-          "to": "09:46",
+          "to": "09:45",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -80,7 +80,15 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "09:41",
+          "from": "09:43",
+          "to": "",
+          "train": "325",
+          "destinationName": "Quai de la Gare",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "09:47",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -147,7 +155,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "09:32",
+          "from": "09:42",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -155,7 +163,7 @@
           "status": "onTime"
         },
         {
-          "from": "09:41",
+          "from": "09:56",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -172,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "09:39",
+          "from": "09:48",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -180,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "09:48",
+          "from": "09:58",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -197,7 +205,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "09:44",
+          "from": "09:43",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -229,7 +237,7 @@
           "status": "onTime"
         },
         {
-          "from": "09:57",
+          "from": "09:56",
           "to": "10:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -273,7 +281,7 @@
           "status": "onTime"
         },
         {
-          "from": "10:02",
+          "from": "10:01",
           "to": "10:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -295,7 +303,7 @@
           "status": "onTime"
         },
         {
-          "from": "10:04",
+          "from": "10:03",
           "to": "10:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -309,18 +317,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "09:38",
-          "to": "09:49",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "09:51",
           "to": "10:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "10:07",
+          "to": "10:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
@@ -335,7 +343,7 @@
           "to": "09:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
-          "platform": "E",
+          "platform": "D",
           "status": "onTime"
         },
         {
@@ -371,6 +379,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-14T08:31:04.142137Z",
-  "busFetchedAtParis": "14.12.2026, 09:31:04"
+  "busFetchedAt": "2026-12-14T08:41:03.393606Z",
+  "busFetchedAtParis": "14.12.2026, 09:41:03"
 }
