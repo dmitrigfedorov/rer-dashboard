@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "15.12.2026, 20:06:08",
+  "fetchedAtParis": "15.12.2026, 20:11:03",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -238,7 +238,7 @@
         },
         {
           "from": "20:27",
-          "to": "20:48",
+          "to": "20:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
@@ -259,8 +259,8 @@
           "status": "cancelled"
         },
         {
-          "from": "20:29",
-          "to": "20:48",
+          "from": "20:30",
+          "to": "20:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
@@ -282,7 +282,7 @@
         },
         {
           "from": "20:32",
-          "to": "20:48",
+          "to": "20:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
@@ -304,7 +304,7 @@
         },
         {
           "from": "20:34",
-          "to": "20:48",
+          "to": "20:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
@@ -317,20 +317,20 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "20:07",
-          "to": "20:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "20:23",
           "to": "20:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "cancelled"
+        },
+        {
+          "from": "20:38",
+          "to": "20:49",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "1",
+          "status": "onTime"
         }
       ]
     },
