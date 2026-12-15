@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "15.12.2026, 15:01:06",
+  "fetchedAtParis": "15.12.2026, 15:06:04",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -28,7 +28,7 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "15:16",
+          "from": "15:17",
           "to": "15:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -105,7 +105,7 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "15:16",
+          "from": "15:17",
           "to": "15:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -273,18 +273,18 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "15:03",
-          "to": "15:19",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "15:17",
           "to": "15:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "3",
+          "status": "onTime"
+        },
+        {
+          "from": "15:31",
+          "to": "15:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "3",
           "status": "onTime"
         }
@@ -325,7 +325,7 @@
           "status": "onTime"
         },
         {
-          "from": "15:24",
+          "from": "15:23",
           "to": "15:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
@@ -361,7 +361,7 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "15:16",
+          "from": "15:17",
           "to": "15:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
