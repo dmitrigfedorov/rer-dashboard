@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "16.12.2026, 16:21:04",
+  "fetchedAtParis": "16.12.2026, 16:26:03",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -14,7 +14,7 @@
           "status": "onTime"
         },
         {
-          "from": "16:43",
+          "from": "16:44",
           "to": "16:46",
           "train": "NORA",
           "destinationName": "Pontoise",
@@ -28,8 +28,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "16:31",
-          "to": "16:34",
+          "from": "16:32",
+          "to": "16:35",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "F",
@@ -39,9 +39,9 @@
           "from": "16:46",
           "to": "16:49",
           "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "destinationName": "Avenue Henri Martin",
           "platform": "F",
-          "status": "onTime"
+          "status": "cancelled"
         }
       ]
     }
@@ -63,7 +63,7 @@
           "status": "onTime"
         },
         {
-          "from": "16:43",
+          "from": "16:44",
           "to": "16:46",
           "train": "NORA",
           "destinationName": "Pontoise",
@@ -105,8 +105,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "16:31",
-          "to": "16:34",
+          "from": "16:32",
+          "to": "16:35",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "F",
@@ -116,9 +116,9 @@
           "from": "16:46",
           "to": "16:49",
           "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "destinationName": "Avenue Henri Martin",
           "platform": "F",
-          "status": "onTime"
+          "status": "cancelled"
         }
       ]
     },
@@ -232,13 +232,13 @@
           "from": "16:28",
           "to": "16:49",
           "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "destinationName": "Avenue Henri Martin",
           "platform": "1",
-          "status": "onTime"
+          "status": "cancelled"
         },
         {
-          "from": "16:43",
-          "to": "17:04",
+          "from": "16:42",
+          "to": "17:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
@@ -254,13 +254,13 @@
           "from": "16:30",
           "to": "16:49",
           "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "destinationName": "Avenue Henri Martin",
           "platform": "1",
-          "status": "onTime"
+          "status": "cancelled"
         },
         {
-          "from": "16:45",
-          "to": "17:04",
+          "from": "16:44",
+          "to": "17:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
@@ -276,9 +276,9 @@
           "from": "16:32",
           "to": "16:49",
           "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "destinationName": "Avenue Henri Martin",
           "platform": "3",
-          "status": "onTime"
+          "status": "cancelled"
         },
         {
           "from": "16:38",
@@ -295,19 +295,19 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "16:20",
-          "to": "16:34",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "16:35",
           "to": "16:49",
           "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "destinationName": "Avenue Henri Martin",
           "platform": "3",
+          "status": "cancelled"
+        },
+        {
+          "from": "16:40",
+          "to": "16:54",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
+          "platform": "1",
           "status": "onTime"
         }
       ]
@@ -317,18 +317,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "16:24",
-          "to": "16:34",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "16:38",
           "to": "16:49",
           "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "destinationName": "Avenue Henri Martin",
+          "platform": "1",
+          "status": "cancelled"
+        },
+        {
+          "from": "16:43",
+          "to": "16:54",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
           "platform": "1",
           "status": "onTime"
         }
@@ -339,8 +339,8 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "16:28",
-          "to": "16:34",
+          "from": "16:29",
+          "to": "16:35",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
@@ -350,9 +350,9 @@
           "from": "16:43",
           "to": "16:49",
           "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "destinationName": "Avenue Henri Martin",
           "platform": "E",
-          "status": "onTime"
+          "status": "cancelled"
         }
       ]
     },
@@ -361,8 +361,8 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "16:31",
-          "to": "16:34",
+          "from": "16:32",
+          "to": "16:35",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "F",
@@ -372,9 +372,9 @@
           "from": "16:46",
           "to": "16:49",
           "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "destinationName": "Avenue Henri Martin",
           "platform": "F",
-          "status": "onTime"
+          "status": "cancelled"
         }
       ]
     }
