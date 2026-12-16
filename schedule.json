@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "16.12.2026, 09:06:08",
+  "fetchedAtParis": "16.12.2026, 09:11:04",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -28,8 +28,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "09:12",
-          "to": "09:14",
+          "from": "09:11",
+          "to": "09:10",
           "train": "JUNE",
           "destinationName": "Juvisy",
           "platform": "E",
@@ -37,7 +37,7 @@
         },
         {
           "from": "09:16",
-          "to": "09:18",
+          "to": "09:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -105,8 +105,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "09:12",
-          "to": "09:14",
+          "from": "09:11",
+          "to": "09:10",
           "train": "JUNE",
           "destinationName": "Juvisy",
           "platform": "E",
@@ -114,7 +114,7 @@
         },
         {
           "from": "09:16",
-          "to": "09:18",
+          "to": "09:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -317,18 +317,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "09:07",
-          "to": "09:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "09:22",
           "to": "09:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "09:37",
+          "to": "09:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
@@ -339,18 +339,18 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "09:07",
-          "to": "09:14",
-          "train": "JUNE",
-          "destinationName": "Juvisy",
+          "from": "09:12",
+          "to": "09:19",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "E",
           "status": "onTime"
         },
         {
-          "from": "09:11",
-          "to": "09:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "from": "09:26",
+          "to": "09:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
           "status": "onTime"
         }
@@ -361,8 +361,8 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "09:12",
-          "to": "09:14",
+          "from": "09:11",
+          "to": "09:10",
           "train": "JUNE",
           "destinationName": "Juvisy",
           "platform": "E",
@@ -370,7 +370,7 @@
         },
         {
           "from": "09:16",
-          "to": "09:18",
+          "to": "09:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
