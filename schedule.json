@@ -1,23 +1,23 @@
 {
-  "fetchedAtParis": "17.12.2026, 05:56:01",
+  "fetchedAtParis": "17.12.2026, 06:01:01",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "05:58",
-          "to": "06:01",
-          "train": "GOTA",
-          "destinationName": "Montigny - Beauchamp",
-          "platform": "2B",
-          "status": "onTime"
-        },
-        {
           "from": "06:13",
           "to": "06:16",
           "train": "NORA",
           "destinationName": "Pontoise",
+          "platform": "2B",
+          "status": "onTime"
+        },
+        {
+          "from": "06:28",
+          "to": "06:30",
+          "train": "GOTA",
+          "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
           "status": "onTime"
         }
@@ -29,7 +29,7 @@
       "rows": [
         {
           "from": "06:18",
-          "to": "06:20",
+          "to": "06:21",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -55,18 +55,18 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "05:58",
-          "to": "06:01",
-          "train": "GOTA",
-          "destinationName": "Montigny - Beauchamp",
-          "platform": "2B",
-          "status": "onTime"
-        },
-        {
           "from": "06:13",
           "to": "06:16",
           "train": "NORA",
           "destinationName": "Pontoise",
+          "platform": "2B",
+          "status": "onTime"
+        },
+        {
+          "from": "06:28",
+          "to": "06:30",
+          "train": "GOTA",
+          "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
           "status": "onTime"
         }
@@ -80,7 +80,15 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "05:58",
+          "from": "06:19",
+          "to": "",
+          "train": "325",
+          "destinationName": "Quai de la Gare",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "06:46",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -98,7 +106,7 @@
       "rows": [
         {
           "from": "06:18",
-          "to": "06:20",
+          "to": "06:21",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -221,16 +229,16 @@
       "title": "Champ de Mars - Tour Eiffel",
       "rows": [
         {
-          "from": "06:00",
-          "to": "06:20",
+          "from": "06:27",
+          "to": "06:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "06:27",
-          "to": "06:48",
+          "from": "06:57",
+          "to": "07:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
@@ -244,14 +252,14 @@
       "rows": [
         {
           "from": "06:02",
-          "to": "06:20",
+          "to": "06:21",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "06:29",
+          "from": "06:30",
           "to": "06:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -266,7 +274,7 @@
       "rows": [
         {
           "from": "06:04",
-          "to": "06:20",
+          "to": "06:21",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
@@ -288,7 +296,7 @@
       "rows": [
         {
           "from": "06:07",
-          "to": "06:20",
+          "to": "06:21",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
@@ -310,14 +318,14 @@
       "rows": [
         {
           "from": "06:10",
-          "to": "06:20",
+          "to": "06:21",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "06:37",
+          "from": "06:38",
           "to": "06:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -332,7 +340,7 @@
       "rows": [
         {
           "from": "06:15",
-          "to": "06:20",
+          "to": "06:21",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "D",
@@ -354,7 +362,7 @@
       "rows": [
         {
           "from": "06:18",
-          "to": "06:20",
+          "to": "06:21",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -371,6 +379,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-17T04:56:01.862388Z",
-  "busFetchedAtParis": "17.12.2026, 05:56:01"
+  "busFetchedAt": "2026-12-17T05:01:01.866981Z",
+  "busFetchedAtParis": "17.12.2026, 06:01:01"
 }
