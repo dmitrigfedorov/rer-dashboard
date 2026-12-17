@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "17.12.2026, 12:51:01",
+  "fetchedAtParis": "17.12.2026, 12:56:03",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "12:55",
+          "from": "12:56",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -155,7 +155,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "12:52",
+          "from": "13:13",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -163,7 +163,7 @@
           "status": "onTime"
         },
         {
-          "from": "13:13",
+          "from": "13:22",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "12:48",
+          "from": "12:57",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -188,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "13:00",
+          "from": "13:12",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -309,18 +309,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "12:53",
-          "to": "13:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "13:07",
           "to": "13:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "13:23",
+          "to": "13:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         }
@@ -371,6 +371,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-17T11:46:03.847553Z",
-  "busFetchedAtParis": "17.12.2026, 12:46:03"
+  "busFetchedAt": "2026-12-17T11:56:03.115307Z",
+  "busFetchedAtParis": "17.12.2026, 12:56:03"
 }
