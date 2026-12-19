@@ -6,8 +6,8 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "00:00",
-          "to": "00:03",
+          "from": "23:59",
+          "to": "00:01",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -39,8 +39,8 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "00:00",
-          "to": "00:03",
+          "from": "23:59",
+          "to": "00:01",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -123,7 +123,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "23:52",
+          "from": "23:53",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -173,7 +173,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "23:50",
+          "from": "00:10",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -181,7 +181,7 @@
           "status": "onTime"
         },
         {
-          "from": "00:11",
+          "from": "00:50",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -291,6 +291,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-19T22:46:06.727826Z",
-  "busFetchedAtParis": "19.12.2026, 23:46:06"
+  "busFetchedAt": "2026-12-19T22:51:07.915785Z",
+  "busFetchedAtParis": "19.12.2026, 23:51:07"
 }
