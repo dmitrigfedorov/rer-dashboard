@@ -6,16 +6,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "10:43",
-          "to": "10:45",
+          "from": "10:59",
+          "to": "11:02",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "10:58",
-          "to": "11:01",
+          "from": "11:13",
+          "to": "11:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -28,8 +28,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "10:45",
-          "to": "10:48",
+          "from": "10:49",
+          "to": "10:51",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -55,16 +55,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "10:43",
-          "to": "10:45",
+          "from": "10:59",
+          "to": "11:02",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "10:58",
-          "to": "11:01",
+          "from": "11:13",
+          "to": "11:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "10:41",
+          "from": "10:55",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "10:57",
+          "from": "11:10",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -105,8 +105,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "10:45",
-          "to": "10:48",
+          "from": "10:49",
+          "to": "10:51",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -155,7 +155,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "10:45",
+          "from": "11:06",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -163,7 +163,7 @@
           "status": "onTime"
         },
         {
-          "from": "11:06",
+          "from": "11:16",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -299,19 +299,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "10:41",
-          "to": "10:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "D",
-          "status": "onTime"
-        },
-        {
           "from": "10:55",
           "to": "11:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "C",
+          "status": "onTime"
+        },
+        {
+          "from": "11:10",
+          "to": "11:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "D",
           "status": "onTime"
         }
       ]
@@ -321,8 +321,8 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "10:45",
-          "to": "10:48",
+          "from": "10:49",
+          "to": "10:51",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -339,6 +339,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-19T09:41:08.151938Z",
-  "busFetchedAtParis": "19.12.2026, 10:41:08"
+  "busFetchedAt": "2026-12-19T09:46:11.543291Z",
+  "busFetchedAtParis": "19.12.2026, 10:46:11"
 }
