@@ -6,16 +6,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "13:53",
-          "to": "13:55",
+          "from": "14:13",
+          "to": "14:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "14:13",
-          "to": "14:15",
+          "from": "14:28",
+          "to": "14:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -55,16 +55,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "13:53",
-          "to": "13:55",
+          "from": "14:13",
+          "to": "14:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "14:13",
-          "to": "14:15",
+          "from": "14:28",
+          "to": "14:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "13:50",
+          "from": "14:17",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "14:17",
+          "from": "14:30",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -136,6 +136,14 @@
           "destinationName": "Château de Vincennes",
           "platform": "",
           "status": "onTime"
+        },
+        {
+          "from": "14:09",
+          "to": "",
+          "train": "325",
+          "destinationName": "Château de Vincennes",
+          "platform": "",
+          "status": "onTime"
         }
       ]
     },
@@ -147,7 +155,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "13:56",
+          "from": "14:07",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -155,7 +163,7 @@
           "status": "onTime"
         },
         {
-          "from": "14:08",
+          "from": "14:19",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -172,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "13:51",
+          "from": "14:03",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -180,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "14:03",
+          "from": "14:17",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -197,7 +205,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "13:49",
+          "from": "14:02",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -205,7 +213,7 @@
           "status": "onTime"
         },
         {
-          "from": "14:02",
+          "from": "14:17",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -291,19 +299,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "13:55",
-          "to": "14:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "14:10",
           "to": "14:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "14:25",
+          "to": "14:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "C",
           "status": "onTime"
         }
       ]
@@ -331,6 +339,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-19T12:46:08.257415Z",
-  "busFetchedAtParis": "19.12.2026, 13:46:08"
+  "busFetchedAt": "2026-12-19T12:56:06.955752Z",
+  "busFetchedAtParis": "19.12.2026, 13:56:06"
 }
