@@ -6,16 +6,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "18:43",
-          "to": "18:45",
+          "from": "18:58",
+          "to": "19:00",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "18:58",
-          "to": "19:00",
+          "from": "19:13",
+          "to": "19:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -28,7 +28,7 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "18:45",
+          "from": "18:46",
           "to": "18:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -55,16 +55,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "18:43",
-          "to": "18:45",
+          "from": "18:58",
+          "to": "19:00",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "18:58",
-          "to": "19:00",
+          "from": "19:13",
+          "to": "19:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -105,7 +105,7 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "18:45",
+          "from": "18:46",
           "to": "18:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -299,19 +299,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "18:41",
-          "to": "18:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "18:55",
           "to": "19:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "19:09",
+          "to": "19:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "unknown",
           "status": "onTime"
         }
       ]
@@ -321,7 +321,7 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "18:45",
+          "from": "18:46",
           "to": "18:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
