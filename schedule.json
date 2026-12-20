@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "07:01",
+          "from": "07:09",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -130,7 +130,7 @@
           "status": "onTime"
         },
         {
-          "from": "07:24",
+          "from": "07:28",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -147,7 +147,15 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "06:35",
+          "from": "06:59",
+          "to": "",
+          "train": "325",
+          "destinationName": "Église de Saint-Mandé",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "07:35",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -164,7 +172,15 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "06:35",
+          "from": "06:54",
+          "to": "",
+          "train": "125",
+          "destinationName": "Jean Le Galleu",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "07:16",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -181,7 +197,15 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "06:31",
+          "from": "06:52",
+          "to": "",
+          "train": "323",
+          "destinationName": "Hôpital Jean Rostand",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "07:15",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -267,19 +291,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "06:40",
-          "to": "06:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "06:55",
           "to": "07:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "07:10",
+          "to": "07:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "C",
           "status": "onTime"
         }
       ]
@@ -307,6 +331,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-20T05:31:07.342024Z",
-  "busFetchedAtParis": "20.12.2026, 06:31:07"
+  "busFetchedAt": "2026-12-20T05:41:06.524572Z",
+  "busFetchedAtParis": "20.12.2026, 06:41:06"
 }
