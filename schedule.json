@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "12:27",
+          "from": "12:28",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "12:17",
+          "from": "12:12",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -299,19 +299,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "12:10",
-          "to": "12:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "12:25",
           "to": "12:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "12:40",
+          "to": "12:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "C",
           "status": "onTime"
         }
       ]
@@ -339,6 +339,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-20T11:06:05.163043Z",
-  "busFetchedAtParis": "20.12.2026, 12:06:05"
+  "busFetchedAt": "2026-12-20T11:11:07.692313Z",
+  "busFetchedAtParis": "20.12.2026, 12:11:07"
 }
