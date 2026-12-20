@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "02:03",
+          "from": "07:04",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -173,7 +173,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "01:36",
+          "from": "06:32",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -259,19 +259,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "06:10",
-          "to": "06:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "06:25",
           "to": "06:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "06:40",
+          "to": "06:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "C",
           "status": "onTime"
         }
       ]
@@ -299,6 +299,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-20T00:26:07.131467Z",
-  "busFetchedAtParis": "20.12.2026, 01:26:07"
+  "busFetchedAt": "2026-12-20T05:11:06.446944Z",
+  "busFetchedAtParis": "20.12.2026, 06:11:06"
 }
