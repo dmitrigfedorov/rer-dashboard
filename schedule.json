@@ -1,12 +1,12 @@
 {
-  "fetchedAtParis": "21.12.2026, 12:36:08",
+  "fetchedAtParis": "21.12.2026, 12:41:08",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "12:43",
+          "from": "12:44",
           "to": "12:46",
           "train": "NORA",
           "destinationName": "Pontoise",
@@ -55,7 +55,7 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "12:43",
+          "from": "12:44",
           "to": "12:46",
           "train": "NORA",
           "destinationName": "Pontoise",
@@ -237,7 +237,7 @@
           "status": "onTime"
         },
         {
-          "from": "12:57",
+          "from": "12:56",
           "to": "13:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -317,18 +317,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "12:37",
-          "to": "12:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "12:53",
           "to": "13:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "13:07",
+          "to": "13:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
