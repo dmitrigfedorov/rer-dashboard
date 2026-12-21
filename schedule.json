@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "21.12.2026, 07:06:06",
+  "fetchedAtParis": "21.12.2026, 07:11:07",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -14,7 +14,7 @@
           "status": "onTime"
         },
         {
-          "from": "07:20",
+          "from": "07:21",
           "to": "07:23",
           "train": "NICO",
           "destinationName": "Pontoise",
@@ -28,8 +28,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "07:16",
-          "to": "07:18",
+          "from": "07:17",
+          "to": "07:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -63,7 +63,7 @@
           "status": "onTime"
         },
         {
-          "from": "07:20",
+          "from": "07:21",
           "to": "07:23",
           "train": "NICO",
           "destinationName": "Pontoise",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "07:12",
+          "from": "07:11",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -105,8 +105,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "07:16",
-          "to": "07:18",
+          "from": "07:17",
+          "to": "07:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -138,7 +138,7 @@
           "status": "onTime"
         },
         {
-          "from": "07:30",
+          "from": "07:31",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -155,7 +155,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "07:08",
+          "from": "07:11",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -163,7 +163,7 @@
           "status": "onTime"
         },
         {
-          "from": "07:13",
+          "from": "07:21",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "07:10",
+          "from": "07:28",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -188,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "07:28",
+          "from": "07:37",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -205,7 +205,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "07:06",
+          "from": "07:17",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -213,7 +213,7 @@
           "status": "onTime"
         },
         {
-          "from": "07:17",
+          "from": "07:27",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -229,18 +229,18 @@
       "title": "Champ de Mars - Tour Eiffel",
       "rows": [
         {
-          "from": "07:07",
-          "to": "07:28",
+          "from": "07:22",
+          "to": "07:43",
           "train": "JUNE",
           "destinationName": "Juvisy",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "07:11",
-          "to": "07:33",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "from": "07:26",
+          "to": "07:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
@@ -251,18 +251,18 @@
       "title": "Pont de l'Alma",
       "rows": [
         {
-          "from": "07:09",
-          "to": "07:28",
-          "train": "JUNE",
-          "destinationName": "Juvisy",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "07:13",
           "to": "07:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "07:25",
+          "to": "07:43",
+          "train": "JUNE",
+          "destinationName": "Juvisy",
           "platform": "1",
           "status": "onTime"
         }
@@ -308,7 +308,7 @@
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
-          "status": "delayed"
+          "status": "onTime"
         }
       ]
     },
@@ -317,18 +317,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "07:07",
-          "to": "07:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "07:17",
           "to": "07:28",
           "train": "JUNE",
           "destinationName": "Juvisy",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "07:22",
+          "to": "07:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         }
@@ -339,8 +339,8 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "07:12",
-          "to": "07:18",
+          "from": "07:13",
+          "to": "07:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "D",
@@ -361,8 +361,8 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "07:16",
-          "to": "07:18",
+          "from": "07:17",
+          "to": "07:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
@@ -379,6 +379,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-21T06:06:06.592507Z",
-  "busFetchedAtParis": "21.12.2026, 07:06:06"
+  "busFetchedAt": "2026-12-21T06:11:07.848313Z",
+  "busFetchedAtParis": "21.12.2026, 07:11:07"
 }
