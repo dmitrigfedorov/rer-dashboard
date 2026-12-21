@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "21.12.2026, 16:36:08",
+  "fetchedAtParis": "21.12.2026, 16:41:07",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -15,7 +15,7 @@
         },
         {
           "from": "16:58",
-          "to": "17:00",
+          "to": "17:01",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -41,7 +41,7 @@
           "train": "BOBA",
           "destinationName": "Brétigny",
           "platform": "E",
-          "status": "cancelled"
+          "status": "onTime"
         }
       ]
     }
@@ -64,7 +64,7 @@
         },
         {
           "from": "16:58",
-          "to": "17:00",
+          "to": "17:01",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -118,7 +118,7 @@
           "train": "BOBA",
           "destinationName": "Brétigny",
           "platform": "E",
-          "status": "cancelled"
+          "status": "onTime"
         }
       ]
     },
@@ -273,18 +273,18 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "16:38",
-          "to": "16:54",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
-          "platform": "3",
-          "status": "cancelled"
-        },
-        {
           "from": "16:47",
           "to": "17:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "3",
+          "status": "onTime"
+        },
+        {
+          "from": "16:53",
+          "to": "17:09",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
           "platform": "3",
           "status": "onTime"
         }
@@ -317,20 +317,20 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "16:37",
-          "to": "16:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "16:43",
           "to": "16:54",
           "train": "BOBA",
           "destinationName": "Brétigny",
           "platform": "1",
           "status": "cancelled"
+        },
+        {
+          "from": "16:52",
+          "to": "17:03",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
         }
       ]
     },
@@ -352,7 +352,7 @@
           "train": "BOBA",
           "destinationName": "Brétigny",
           "platform": "D",
-          "status": "cancelled"
+          "status": "onTime"
         }
       ]
     },
@@ -374,7 +374,7 @@
           "train": "BOBA",
           "destinationName": "Brétigny",
           "platform": "E",
-          "status": "cancelled"
+          "status": "onTime"
         }
       ]
     }
