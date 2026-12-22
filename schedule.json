@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "22.12.2026, 11:06:10",
+  "fetchedAtParis": "22.12.2026, 11:11:26",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "11:23",
+          "from": "11:22",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -130,7 +130,7 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "11:08",
+          "from": "11:20",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -138,7 +138,7 @@
           "status": "onTime"
         },
         {
-          "from": "11:20",
+          "from": "11:33",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "11:11",
+          "from": "11:25",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -188,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "11:25",
+          "from": "11:37",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -205,7 +205,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "11:12",
+          "from": "11:14",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -317,18 +317,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "11:08",
-          "to": "11:20",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "11:21",
           "to": "11:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "11:37",
+          "to": "11:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
@@ -379,6 +379,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-22T10:06:10.133871Z",
-  "busFetchedAtParis": "22.12.2026, 11:06:10"
+  "busFetchedAt": "2026-12-22T10:11:26.613848Z",
+  "busFetchedAtParis": "22.12.2026, 11:11:26"
 }
