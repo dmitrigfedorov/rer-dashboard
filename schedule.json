@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "23.12.2026, 18:16:06",
+  "fetchedAtParis": "23.12.2026, 18:21:07",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,19 +7,19 @@
       "rows": [
         {
           "from": "18:28",
-          "to": "18:31",
+          "to": "18:30",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "18:45",
-          "to": "18:48",
+          "from": "18:50",
+          "to": "18:53",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
-          "status": "onTime"
+          "status": "delayed"
         }
       ]
     },
@@ -28,19 +28,19 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "18:16",
-          "to": "18:16",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "from": "18:21",
+          "to": "18:22",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
           "platform": "E",
           "status": "onTime"
         },
         {
-          "from": "18:21",
-          "to": "18:24",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
-          "platform": "E",
+          "from": "18:32",
+          "to": "18:34",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "F",
           "status": "onTime"
         }
       ]
@@ -56,19 +56,19 @@
       "rows": [
         {
           "from": "18:28",
-          "to": "18:31",
+          "to": "18:30",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "18:45",
-          "to": "18:48",
+          "from": "18:50",
+          "to": "18:53",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
-          "status": "onTime"
+          "status": "delayed"
         }
       ]
     },
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "18:18",
+          "from": "18:22",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "18:22",
+          "from": "18:35",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -105,19 +105,19 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "18:16",
-          "to": "18:16",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "from": "18:21",
+          "to": "18:22",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
           "platform": "E",
           "status": "onTime"
         },
         {
-          "from": "18:21",
-          "to": "18:24",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
-          "platform": "E",
+          "from": "18:32",
+          "to": "18:34",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "F",
           "status": "onTime"
         }
       ]
@@ -130,15 +130,7 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "18:20",
-          "to": "",
-          "train": "325",
-          "destinationName": "Château de Vincennes",
-          "platform": "",
-          "status": "onTime"
-        },
-        {
-          "from": "18:42",
+          "from": "18:41",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -155,7 +147,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "18:20",
+          "from": "18:31",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -163,7 +155,7 @@
           "status": "onTime"
         },
         {
-          "from": "18:32",
+          "from": "18:52",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -180,7 +172,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "18:19",
+          "from": "18:24",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -188,7 +180,7 @@
           "status": "onTime"
         },
         {
-          "from": "18:21",
+          "from": "18:36",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -204,14 +196,6 @@
       "title": "Molière",
       "destination": "Hôpital Jean Rostand",
       "rows": [
-        {
-          "from": "18:19",
-          "to": "",
-          "train": "323",
-          "destinationName": "Hôpital Jean Rostand",
-          "platform": "",
-          "status": "onTime"
-        },
         {
           "from": "18:28",
           "to": "",
@@ -229,18 +213,18 @@
       "title": "Champ de Mars - Tour Eiffel",
       "rows": [
         {
-          "from": "18:18",
-          "to": "18:39",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
+          "from": "18:27",
+          "to": "18:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "18:28",
-          "to": "18:49",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "from": "18:33",
+          "to": "18:54",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
           "platform": "1",
           "status": "onTime"
         }
@@ -259,8 +243,8 @@
           "status": "onTime"
         },
         {
-          "from": "18:30",
-          "to": "18:49",
+          "from": "18:29",
+          "to": "18:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
@@ -273,18 +257,18 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "18:17",
-          "to": "18:33",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "18:23",
           "to": "18:39",
           "train": "BOBA",
           "destinationName": "Brétigny",
+          "platform": "3",
+          "status": "onTime"
+        },
+        {
+          "from": "18:32",
+          "to": "18:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "3",
           "status": "onTime"
         }
@@ -295,18 +279,18 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "18:19",
-          "to": "18:33",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "18:25",
           "to": "18:39",
           "train": "BOBA",
           "destinationName": "Brétigny",
+          "platform": "3",
+          "status": "onTime"
+        },
+        {
+          "from": "18:34",
+          "to": "18:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "3",
           "status": "onTime"
         }
@@ -318,14 +302,14 @@
       "rows": [
         {
           "from": "18:23",
-          "to": "18:33",
+          "to": "18:34",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "18:28",
+          "from": "18:29",
           "to": "18:39",
           "train": "BOBA",
           "destinationName": "Brétigny",
@@ -339,18 +323,18 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "18:18",
-          "to": "18:24",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
+          "from": "18:28",
+          "to": "18:34",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "D",
           "status": "onTime"
         },
         {
-          "from": "18:27",
-          "to": "18:33",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "from": "18:33",
+          "to": "18:39",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
           "platform": "D",
           "status": "onTime"
         }
@@ -361,24 +345,24 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "18:16",
-          "to": "18:16",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "from": "18:21",
+          "to": "18:22",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
           "platform": "E",
           "status": "onTime"
         },
         {
-          "from": "18:21",
-          "to": "18:24",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
-          "platform": "E",
+          "from": "18:32",
+          "to": "18:34",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "F",
           "status": "onTime"
         }
       ]
     }
   ],
-  "busFetchedAt": "2026-12-23T17:16:06.789344Z",
-  "busFetchedAtParis": "23.12.2026, 18:16:06"
+  "busFetchedAt": "2026-12-23T17:21:07.374770Z",
+  "busFetchedAtParis": "23.12.2026, 18:21:07"
 }
