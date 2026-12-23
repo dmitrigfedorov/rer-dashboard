@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "23.12.2026, 13:36:07",
+  "fetchedAtParis": "23.12.2026, 13:41:08",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "13:53",
-          "to": "13:56",
+          "to": "13:55",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -56,7 +56,7 @@
       "rows": [
         {
           "from": "13:53",
-          "to": "13:56",
+          "to": "13:55",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "13:40",
+          "from": "13:42",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "13:42",
+          "from": "13:43",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -138,7 +138,7 @@
           "status": "onTime"
         },
         {
-          "from": "14:05",
+          "from": "14:06",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -163,7 +163,7 @@
           "status": "onTime"
         },
         {
-          "from": "14:06",
+          "from": "13:55",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "13:39",
+          "from": "13:47",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -188,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "13:49",
+          "from": "14:01",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -205,7 +205,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "13:41",
+          "from": "13:42",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -237,7 +237,7 @@
           "status": "onTime"
         },
         {
-          "from": "13:57",
+          "from": "13:56",
           "to": "14:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -303,7 +303,7 @@
           "status": "onTime"
         },
         {
-          "from": "14:04",
+          "from": "14:03",
           "to": "14:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -317,18 +317,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "13:38",
-          "to": "13:49",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "13:53",
           "to": "14:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "14:07",
+          "to": "14:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
@@ -347,7 +347,7 @@
           "status": "onTime"
         },
         {
-          "from": "13:58",
+          "from": "13:57",
           "to": "14:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
@@ -379,6 +379,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-23T12:36:07.406190Z",
-  "busFetchedAtParis": "23.12.2026, 13:36:07"
+  "busFetchedAt": "2026-12-23T12:41:08.924490Z",
+  "busFetchedAtParis": "23.12.2026, 13:41:08"
 }
