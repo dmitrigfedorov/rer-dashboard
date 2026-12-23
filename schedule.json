@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "23.12.2026, 12:46:21",
+  "fetchedAtParis": "23.12.2026, 12:51:07",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "12:58",
-          "to": "13:01",
+          "to": "13:00",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
@@ -56,7 +56,7 @@
       "rows": [
         {
           "from": "12:58",
-          "to": "13:01",
+          "to": "13:00",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
@@ -229,7 +229,7 @@
       "title": "Champ de Mars - Tour Eiffel",
       "rows": [
         {
-          "from": "12:58",
+          "from": "12:57",
           "to": "13:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -273,20 +273,20 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "12:47",
-          "to": "13:03",
+          "from": "13:02",
+          "to": "13:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
           "status": "onTime"
         },
         {
-          "from": "12:47",
-          "to": "13:03",
-          "train": "ROMI",
-          "destinationName": "Avenue Henri Martin",
+          "from": "13:17",
+          "to": "13:33",
+          "train": "HONA",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
-          "status": "cancelled"
+          "status": "onTime"
         }
       ]
     },
@@ -295,20 +295,20 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "12:49",
-          "to": "13:03",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "12:50",
           "to": "13:03",
           "train": "ROMI",
           "destinationName": "Avenue Henri Martin",
           "platform": "3",
           "status": "cancelled"
+        },
+        {
+          "from": "13:04",
+          "to": "13:19",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "3",
+          "status": "onTime"
         }
       ]
     },
@@ -339,20 +339,20 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "12:49",
-          "to": "12:55",
-          "train": "ROMI",
-          "destinationName": "Orly Ville",
-          "platform": "E",
-          "status": "onTime"
-        },
-        {
           "from": "12:57",
           "to": "13:03",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "E",
           "status": "onTime"
+        },
+        {
+          "from": "12:57",
+          "to": "13:03",
+          "train": "ROMI",
+          "destinationName": "Avenue Henri Martin",
+          "platform": "E",
+          "status": "cancelled"
         }
       ]
     },
