@@ -6,7 +6,7 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "22:29",
+          "from": "22:28",
           "to": "22:31",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
@@ -24,12 +24,12 @@
           "to": "22:18",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
+          "platform": "E",
           "status": "onTime"
         },
         {
-          "from": "22:28",
-          "to": "22:31",
+          "from": "22:29",
+          "to": "22:32",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "F",
@@ -47,7 +47,7 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "22:29",
+          "from": "22:28",
           "to": "22:31",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
@@ -64,7 +64,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "22:09",
+          "from": "22:27",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -72,7 +72,7 @@
           "status": "onTime"
         },
         {
-          "from": "22:10",
+          "from": "22:43",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -93,12 +93,12 @@
           "to": "22:18",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
+          "platform": "E",
           "status": "onTime"
         },
         {
-          "from": "22:28",
-          "to": "22:31",
+          "from": "22:29",
+          "to": "22:32",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "F",
@@ -114,7 +114,7 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "22:29",
+          "from": "22:30",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -139,7 +139,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "22:09",
+          "from": "22:38",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -147,7 +147,7 @@
           "status": "onTime"
         },
         {
-          "from": "22:38",
+          "from": "22:51",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -164,7 +164,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "22:15",
+          "from": "22:27",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -172,7 +172,7 @@
           "status": "onTime"
         },
         {
-          "from": "22:27",
+          "from": "22:42",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -233,8 +233,8 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "22:15",
-          "to": "22:31",
+          "from": "22:16",
+          "to": "22:32",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
@@ -247,8 +247,8 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "22:17",
-          "to": "22:31",
+          "from": "22:18",
+          "to": "22:32",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
@@ -261,8 +261,8 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "22:21",
-          "to": "22:31",
+          "from": "22:22",
+          "to": "22:32",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
@@ -275,16 +275,8 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "22:12",
-          "to": "22:18",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "D",
-          "status": "onTime"
-        },
-        {
-          "from": "22:25",
-          "to": "22:31",
+          "from": "22:26",
+          "to": "22:32",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
@@ -301,12 +293,12 @@
           "to": "22:18",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
+          "platform": "E",
           "status": "onTime"
         },
         {
-          "from": "22:28",
-          "to": "22:31",
+          "from": "22:29",
+          "to": "22:32",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "F",
@@ -315,6 +307,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-24T21:06:10.279562Z",
-  "busFetchedAtParis": "24.12.2026, 22:06:10"
+  "busFetchedAt": "2026-12-24T21:16:07.838561Z",
+  "busFetchedAtParis": "24.12.2026, 22:16:07"
 }
