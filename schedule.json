@@ -56,7 +56,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "22:46",
+          "from": "22:45",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -64,7 +64,7 @@
           "status": "onTime"
         },
         {
-          "from": "22:52",
+          "from": "22:53",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -98,7 +98,15 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "22:42",
+          "from": "23:10",
+          "to": "",
+          "train": "325",
+          "destinationName": "Château de Vincennes",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "23:23",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -115,7 +123,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "22:43",
+          "from": "22:48",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -123,7 +131,7 @@
           "status": "onTime"
         },
         {
-          "from": "22:51",
+          "from": "23:18",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -140,7 +148,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "22:40",
+          "from": "23:21",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -148,7 +156,7 @@
           "status": "onTime"
         },
         {
-          "from": "23:21",
+          "from": "23:41",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -166,6 +174,14 @@
       "rows": [
         {
           "from": "22:57",
+          "to": "",
+          "train": "323",
+          "destinationName": "Hôpital Jean Rostand",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "23:16",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -275,6 +291,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-24T21:36:15.914128Z",
-  "busFetchedAtParis": "24.12.2026, 22:36:15"
+  "busFetchedAt": "2026-12-24T21:46:05.109977Z",
+  "busFetchedAtParis": "24.12.2026, 22:46:05"
 }
