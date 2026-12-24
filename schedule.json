@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "24.12.2026, 21:41:20",
+  "fetchedAtParis": "24.12.2026, 21:46:05",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "21:58",
-          "to": "22:01",
+          "to": "22:00",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
@@ -56,7 +56,7 @@
       "rows": [
         {
           "from": "21:58",
-          "to": "22:01",
+          "to": "22:00",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
@@ -229,16 +229,16 @@
       "title": "Champ de Mars - Tour Eiffel",
       "rows": [
         {
-          "from": "21:42",
-          "to": "22:03",
+          "from": "21:57",
+          "to": "22:18",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "21:57",
-          "to": "22:18",
+          "from": "22:11",
+          "to": "22:32",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
@@ -251,16 +251,16 @@
       "title": "Pont de l'Alma",
       "rows": [
         {
-          "from": "21:44",
-          "to": "22:03",
+          "from": "22:00",
+          "to": "22:18",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "22:00",
-          "to": "22:18",
+          "from": "22:13",
+          "to": "22:32",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
@@ -339,19 +339,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "21:41",
-          "to": "21:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "E",
-          "status": "onTime"
-        },
-        {
           "from": "21:57",
           "to": "22:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
+          "status": "onTime"
+        },
+        {
+          "from": "22:12",
+          "to": "22:18",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "D",
           "status": "onTime"
         }
       ]
