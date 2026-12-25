@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "07:03",
+          "from": "07:01",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -147,7 +147,15 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "06:33",
+          "from": "06:53",
+          "to": "",
+          "train": "325",
+          "destinationName": "Église de Saint-Mandé",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "07:55",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -164,7 +172,15 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "06:31",
+          "from": "07:03",
+          "to": "",
+          "train": "125",
+          "destinationName": "Jean Le Galleu",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "08:09",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -181,7 +197,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "06:34",
+          "from": "06:36",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -315,6 +331,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-25T05:31:07.610129Z",
-  "busFetchedAtParis": "25.12.2026, 06:31:07"
+  "busFetchedAt": "2026-12-25T05:36:08.082690Z",
+  "busFetchedAtParis": "25.12.2026, 06:36:08"
 }
