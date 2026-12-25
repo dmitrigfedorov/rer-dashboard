@@ -122,7 +122,15 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "06:25",
+          "from": "06:45",
+          "to": "",
+          "train": "325",
+          "destinationName": "Château de Vincennes",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "07:47",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -139,7 +147,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "06:32",
+          "from": "06:33",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -156,7 +164,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "06:30",
+          "from": "06:31",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -307,6 +315,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-25T05:21:07.469787Z",
-  "busFetchedAtParis": "25.12.2026, 06:21:07"
+  "busFetchedAt": "2026-12-25T05:31:07.610129Z",
+  "busFetchedAtParis": "25.12.2026, 06:31:07"
 }
