@@ -6,16 +6,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "18:43",
-          "to": "18:45",
+          "from": "19:15",
+          "to": "19:17",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "19:14",
-          "to": "19:15",
+          "from": "19:43",
+          "to": "19:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -28,12 +28,12 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "18:45",
-          "to": "18:48",
+          "from": "18:50",
+          "to": "18:52",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
           "from": "19:15",
@@ -55,16 +55,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "18:43",
-          "to": "18:45",
+          "from": "19:15",
+          "to": "19:17",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "19:14",
-          "to": "19:15",
+          "from": "19:43",
+          "to": "19:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "18:52",
+          "from": "18:49",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "19:05",
+          "from": "19:04",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -105,12 +105,12 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "18:45",
-          "to": "18:48",
+          "from": "18:50",
+          "to": "18:52",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
           "from": "19:15",
@@ -130,7 +130,7 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "18:45",
+          "from": "18:57",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -138,7 +138,7 @@
           "status": "onTime"
         },
         {
-          "from": "18:57",
+          "from": "19:10",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -155,7 +155,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "18:43",
+          "from": "18:55",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -163,7 +163,7 @@
           "status": "onTime"
         },
         {
-          "from": "18:55",
+          "from": "19:07",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "18:45",
+          "from": "18:46",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -205,7 +205,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "18:45",
+          "from": "19:07",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -213,7 +213,7 @@
           "status": "onTime"
         },
         {
-          "from": "19:07",
+          "from": "19:28",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -299,16 +299,16 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "18:41",
-          "to": "18:48",
+          "from": "19:10",
+          "to": "19:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "C",
           "status": "onTime"
         },
         {
-          "from": "19:10",
-          "to": "19:18",
+          "from": "19:40",
+          "to": "19:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "C",
@@ -321,12 +321,12 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "18:45",
-          "to": "18:48",
+          "from": "18:50",
+          "to": "18:52",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
           "from": "19:15",
@@ -339,6 +339,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-27T17:41:05.520483Z",
-  "busFetchedAtParis": "27.12.2026, 18:41:05"
+  "busFetchedAt": "2026-12-27T17:46:08.117607Z",
+  "busFetchedAtParis": "27.12.2026, 18:46:08"
 }
