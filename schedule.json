@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "22:39",
+          "from": "22:43",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -204,6 +204,14 @@
       "title": "Molière",
       "destination": "Hôpital Jean Rostand",
       "rows": [
+        {
+          "from": "22:35",
+          "to": "",
+          "train": "323",
+          "destinationName": "Hôpital Jean Rostand",
+          "platform": "",
+          "status": "onTime"
+        },
         {
           "from": "22:58",
           "to": "",
@@ -331,6 +339,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-27T21:31:06.149423Z",
-  "busFetchedAtParis": "27.12.2026, 22:31:06"
+  "busFetchedAt": "2026-12-27T21:36:07.141611Z",
+  "busFetchedAtParis": "27.12.2026, 22:36:07"
 }
