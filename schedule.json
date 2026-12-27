@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "06:13",
-          "to": "06:16",
+          "to": "06:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -56,7 +56,7 @@
       "rows": [
         {
           "from": "06:13",
-          "to": "06:16",
+          "to": "06:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -173,7 +173,15 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "06:00",
+          "from": "06:15",
+          "to": "",
+          "train": "323",
+          "destinationName": "Hôpital Jean Rostand",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "06:53",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
