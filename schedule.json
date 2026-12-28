@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "28.12.2026, 18:06:20",
+  "fetchedAtParis": "28.12.2026, 18:11:06",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "18:13",
-          "to": "18:16",
+          "to": "18:15",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -19,7 +19,7 @@
           "train": "VICO",
           "destinationName": "Versailles Château Rive Gauche",
           "platform": "2B",
-          "status": "onTime"
+          "status": "cancelled"
         }
       ]
     },
@@ -28,19 +28,19 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "18:07",
-          "to": "18:09",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
+          "from": "18:17",
+          "to": "18:19",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "F",
           "status": "onTime"
         },
         {
-          "from": "18:16",
-          "to": "18:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "F",
+          "from": "18:21",
+          "to": "18:24",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
+          "platform": "E",
           "status": "onTime"
         }
       ]
@@ -56,7 +56,7 @@
       "rows": [
         {
           "from": "18:13",
-          "to": "18:16",
+          "to": "18:15",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -68,7 +68,7 @@
           "train": "VICO",
           "destinationName": "Versailles Château Rive Gauche",
           "platform": "2B",
-          "status": "onTime"
+          "status": "cancelled"
         }
       ]
     },
@@ -105,19 +105,19 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "18:07",
-          "to": "18:09",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
+          "from": "18:17",
+          "to": "18:19",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "F",
           "status": "onTime"
         },
         {
-          "from": "18:16",
-          "to": "18:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "F",
+          "from": "18:21",
+          "to": "18:24",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
+          "platform": "E",
           "status": "onTime"
         }
       ]
@@ -251,18 +251,18 @@
       "title": "Pont de l'Alma",
       "rows": [
         {
-          "from": "18:07",
-          "to": "18:25",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "18:14",
           "to": "18:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "18:20",
+          "to": "18:39",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
           "platform": "1",
           "status": "onTime"
         }
@@ -273,18 +273,18 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "18:09",
-          "to": "18:25",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "18:17",
           "to": "18:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "3",
+          "status": "onTime"
+        },
+        {
+          "from": "18:23",
+          "to": "18:39",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
           "platform": "3",
           "status": "onTime"
         }
@@ -296,7 +296,7 @@
       "rows": [
         {
           "from": "18:10",
-          "to": "18:25",
+          "to": "18:24",
           "train": "BOBA",
           "destinationName": "Brétigny",
           "platform": "3",
@@ -317,18 +317,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "18:07",
-          "to": "18:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
+          "from": "18:14",
+          "to": "18:24",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "18:14",
-          "to": "18:25",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
+          "from": "18:22",
+          "to": "18:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         }
@@ -339,8 +339,8 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "18:12",
-          "to": "18:18",
+          "from": "18:13",
+          "to": "18:19",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "D",
@@ -348,7 +348,7 @@
         },
         {
           "from": "18:18",
-          "to": "18:25",
+          "to": "18:24",
           "train": "BOBA",
           "destinationName": "Brétigny",
           "platform": "D",
@@ -361,19 +361,19 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "18:07",
-          "to": "18:09",
-          "train": "BOBA",
-          "destinationName": "Brétigny",
+          "from": "18:17",
+          "to": "18:19",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "F",
           "status": "onTime"
         },
         {
-          "from": "18:16",
-          "to": "18:18",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "F",
+          "from": "18:21",
+          "to": "18:24",
+          "train": "BOBA",
+          "destinationName": "Brétigny",
+          "platform": "E",
           "status": "onTime"
         }
       ]
