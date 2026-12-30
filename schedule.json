@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "30.12.2026, 21:01:07",
+  "fetchedAtParis": "30.12.2026, 21:06:07",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -28,20 +28,20 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "21:00",
-          "to": "21:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
-          "status": "onTime"
-        },
-        {
           "from": "21:15",
           "to": "21:18",
           "train": "ZEBA",
           "destinationName": "Paris Austerlitz",
           "platform": "F",
           "status": "cancelled"
+        },
+        {
+          "from": "21:31",
+          "to": "21:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "F",
+          "status": "onTime"
         }
       ]
     }
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "21:04",
+          "from": "21:19",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "21:19",
+          "from": "21:34",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -105,20 +105,20 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "21:00",
-          "to": "21:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
-          "status": "onTime"
-        },
-        {
           "from": "21:15",
           "to": "21:18",
           "train": "ZEBA",
           "destinationName": "Paris Austerlitz",
           "platform": "F",
           "status": "cancelled"
+        },
+        {
+          "from": "21:31",
+          "to": "21:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "F",
+          "status": "onTime"
         }
       ]
     },
@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "21:07",
+          "from": "21:14",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -188,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "21:12",
+          "from": "21:31",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -229,18 +229,18 @@
       "title": "Champ de Mars - Tour Eiffel",
       "rows": [
         {
-          "from": "21:05",
-          "to": "21:18",
-          "train": "ZEBA",
-          "destinationName": "Paris Austerlitz",
+          "from": "21:13",
+          "to": "21:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "21:14",
-          "to": "21:35",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "from": "21:26",
+          "to": "21:48",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
@@ -259,8 +259,8 @@
           "status": "onTime"
         },
         {
-          "from": "21:16",
-          "to": "21:35",
+          "from": "21:15",
+          "to": "21:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
@@ -281,8 +281,8 @@
           "status": "onTime"
         },
         {
-          "from": "21:19",
-          "to": "21:35",
+          "from": "21:17",
+          "to": "21:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
@@ -303,8 +303,8 @@
           "status": "onTime"
         },
         {
-          "from": "21:21",
-          "to": "21:35",
+          "from": "21:20",
+          "to": "21:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "3",
@@ -325,8 +325,8 @@
           "status": "onTime"
         },
         {
-          "from": "21:25",
-          "to": "21:35",
+          "from": "21:23",
+          "to": "21:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
@@ -347,8 +347,8 @@
           "status": "onTime"
         },
         {
-          "from": "21:29",
-          "to": "21:35",
+          "from": "21:27",
+          "to": "21:33",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
@@ -361,24 +361,24 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "21:00",
-          "to": "21:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
-          "status": "onTime"
-        },
-        {
           "from": "21:15",
           "to": "21:18",
           "train": "ZEBA",
           "destinationName": "Paris Austerlitz",
           "platform": "F",
           "status": "cancelled"
+        },
+        {
+          "from": "21:31",
+          "to": "21:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "F",
+          "status": "onTime"
         }
       ]
     }
   ],
-  "busFetchedAt": "2026-12-30T20:01:07.007938Z",
-  "busFetchedAtParis": "30.12.2026, 21:01:07"
+  "busFetchedAt": "2026-12-30T20:06:07.260862Z",
+  "busFetchedAtParis": "30.12.2026, 21:06:07"
 }
