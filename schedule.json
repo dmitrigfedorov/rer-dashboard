@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "23:57",
-          "to": "23:59",
+          "to": "00:00",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
@@ -48,7 +48,7 @@
       "rows": [
         {
           "from": "23:57",
-          "to": "23:59",
+          "to": "00:00",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
@@ -249,18 +249,18 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "23:47",
-          "to": "00:03",
+          "from": "00:47",
+          "to": "01:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "00:47",
-          "to": "01:02",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "from": "01:19",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
           "platform": "1",
           "status": "onTime"
         }
@@ -271,18 +271,18 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "23:49",
-          "to": "00:03",
+          "from": "00:49",
+          "to": "01:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         },
         {
-          "from": "00:49",
-          "to": "01:02",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "from": "01:21",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
           "platform": "1",
           "status": "onTime"
         }
@@ -355,6 +355,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-31T22:46:03.068016Z",
-  "busFetchedAtParis": "31.12.2026, 23:46:03"
+  "busFetchedAt": "2026-12-31T22:51:07.436741Z",
+  "busFetchedAtParis": "31.12.2026, 23:51:07"
 }
