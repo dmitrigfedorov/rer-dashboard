@@ -20,18 +20,18 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "00:01",
-          "to": "00:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
-          "status": "onTime"
-        },
-        {
           "from": "01:00",
           "to": "01:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "B",
+          "status": "onTime"
+        },
+        {
+          "from": "01:33",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
           "platform": "B",
           "status": "onTime"
         }
@@ -64,7 +64,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "00:01",
+          "from": "00:49",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -72,7 +72,7 @@
           "status": "onTime"
         },
         {
-          "from": "00:49",
+          "from": "01:10",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -89,18 +89,18 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "00:01",
-          "to": "00:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
-          "status": "onTime"
-        },
-        {
           "from": "01:00",
           "to": "01:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "B",
+          "status": "onTime"
+        },
+        {
+          "from": "01:33",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
           "platform": "B",
           "status": "onTime"
         }
@@ -114,15 +114,7 @@
       "destination": "Jean-Jacques Rousseau",
       "rows": [
         {
-          "from": "23:57",
-          "to": "",
-          "train": "325",
-          "destinationName": "Château de Vincennes",
-          "platform": "",
-          "status": "onTime"
-        },
-        {
-          "from": "00:15",
+          "from": "00:14",
           "to": "",
           "train": "325",
           "destinationName": "Château de Vincennes",
@@ -147,7 +139,7 @@
           "status": "onTime"
         },
         {
-          "from": "00:24",
+          "from": "00:23",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -164,7 +156,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "23:58",
+          "from": "00:17",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -172,7 +164,7 @@
           "status": "onTime"
         },
         {
-          "from": "00:17",
+          "from": "00:41",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -188,14 +180,6 @@
       "title": "Molière",
       "destination": "Hôpital Jean Rostand",
       "rows": [
-        {
-          "from": "00:03",
-          "to": "",
-          "train": "323",
-          "destinationName": "Hôpital Jean Rostand",
-          "platform": "",
-          "status": "onTime"
-        },
         {
           "from": "00:31",
           "to": "",
@@ -337,24 +321,24 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "00:01",
-          "to": "00:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "F",
-          "status": "onTime"
-        },
-        {
           "from": "01:00",
           "to": "01:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "B",
           "status": "onTime"
+        },
+        {
+          "from": "01:33",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
+          "platform": "B",
+          "status": "onTime"
         }
       ]
     }
   ],
-  "busFetchedAt": "2026-12-31T22:56:16.379711Z",
-  "busFetchedAtParis": "31.12.2026, 23:56:16"
+  "busFetchedAt": "2026-12-31T23:06:07.323982Z",
+  "busFetchedAtParis": "01.01.2027, 00:06:07"
 }
