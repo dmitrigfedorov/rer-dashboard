@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "31.12.2026, 09:31:07",
+  "fetchedAtParis": "31.12.2026, 09:36:06",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "09:43",
-          "to": "09:45",
+          "to": "09:46",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -41,7 +41,7 @@
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
-          "status": "onTime"
+          "status": "delayed"
         }
       ]
     }
@@ -56,7 +56,7 @@
       "rows": [
         {
           "from": "09:43",
-          "to": "09:45",
+          "to": "09:46",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -118,7 +118,7 @@
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
-          "status": "onTime"
+          "status": "delayed"
         }
       ]
     },
@@ -234,15 +234,15 @@
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
-          "from": "10:28",
-          "to": "10:50",
+          "from": "10:33",
+          "to": "10:54",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
-          "status": "onTime"
+          "status": "delayed"
         }
       ]
     },
@@ -256,15 +256,15 @@
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
-          "status": "onTime"
+          "status": "delayed"
         },
         {
-          "from": "10:31",
-          "to": "10:50",
+          "from": "10:36",
+          "to": "10:54",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
-          "status": "onTime"
+          "status": "delayed"
         }
       ]
     },
@@ -273,20 +273,20 @@
       "title": "Invalides",
       "rows": [
         {
-          "from": "09:32",
-          "to": "09:49",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "10:07",
           "to": "10:24",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
-          "status": "onTime"
+          "status": "delayed"
+        },
+        {
+          "from": "10:38",
+          "to": "10:54",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "3",
+          "status": "delayed"
         }
       ]
     },
@@ -295,20 +295,20 @@
       "title": "Musée d'Orsay",
       "rows": [
         {
-          "from": "09:34",
-          "to": "09:49",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "3",
-          "status": "onTime"
-        },
-        {
           "from": "10:09",
           "to": "10:24",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
-          "status": "onTime"
+          "status": "delayed"
+        },
+        {
+          "from": "10:39",
+          "to": "10:54",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "3",
+          "status": "delayed"
         }
       ]
     },
@@ -330,7 +330,7 @@
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
-          "status": "onTime"
+          "status": "delayed"
         }
       ]
     },
@@ -339,7 +339,7 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "09:42",
+          "from": "09:43",
           "to": "09:49",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
@@ -352,7 +352,7 @@
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "E",
-          "status": "onTime"
+          "status": "delayed"
         }
       ]
     },
@@ -374,7 +374,7 @@
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "F",
-          "status": "onTime"
+          "status": "delayed"
         }
       ]
     }
