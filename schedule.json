@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "19:43",
-          "to": "19:45",
+          "to": "19:46",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -15,7 +15,7 @@
         },
         {
           "from": "20:13",
-          "to": "20:15",
+          "to": "20:16",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -56,7 +56,7 @@
       "rows": [
         {
           "from": "19:43",
-          "to": "19:45",
+          "to": "19:46",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -64,7 +64,7 @@
         },
         {
           "from": "20:13",
-          "to": "20:15",
+          "to": "20:16",
           "train": "NORA",
           "destinationName": "Pontoise",
           "platform": "2B",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "20:06",
+          "from": "20:12",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "20:13",
+          "from": "20:15",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -180,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "19:34",
+          "from": "19:53",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -188,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "19:52",
+          "from": "20:02",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -205,7 +205,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "19:30",
+          "from": "19:50",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -213,7 +213,7 @@
           "status": "onTime"
         },
         {
-          "from": "19:50",
+          "from": "20:11",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -238,7 +238,7 @@
         },
         {
           "from": "19:58",
-          "to": "20:19",
+          "to": "20:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "1",
@@ -273,8 +273,8 @@
           "status": "onTime"
         },
         {
-          "from": "20:03",
-          "to": "20:19",
+          "from": "20:02",
+          "to": "20:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
@@ -296,7 +296,7 @@
         },
         {
           "from": "20:05",
-          "to": "20:19",
+          "to": "20:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "3",
@@ -309,18 +309,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "19:37",
-          "to": "19:48",
-          "train": "MONA",
-          "destinationName": "Massy-Palaiseau",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "19:53",
           "to": "20:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "20:08",
+          "to": "20:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
           "platform": "1",
           "status": "onTime"
         }
@@ -335,7 +335,7 @@
           "to": "19:48",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
-          "platform": "E",
+          "platform": "D",
           "status": "onTime"
         },
         {
@@ -371,6 +371,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2026-12-31T18:31:07.637377Z",
-  "busFetchedAtParis": "31.12.2026, 19:31:07"
+  "busFetchedAt": "2026-12-31T18:41:05.541410Z",
+  "busFetchedAtParis": "31.12.2026, 19:41:05"
 }
