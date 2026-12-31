@@ -7,7 +7,7 @@
       "rows": [
         {
           "from": "22:28",
-          "to": "22:30",
+          "to": "22:31",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
@@ -56,7 +56,7 @@
       "rows": [
         {
           "from": "22:28",
-          "to": "22:30",
+          "to": "22:31",
           "train": "GOTA",
           "destinationName": "Montigny - Beauchamp",
           "platform": "2B",
@@ -229,14 +229,6 @@
       "title": "Champ de Mars - Tour Eiffel",
       "rows": [
         {
-          "from": "22:10",
-          "to": "22:31",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "00:41",
           "to": "01:02",
           "train": "ROMI",
@@ -264,14 +256,6 @@
       "id": "invalides",
       "title": "Invalides",
       "rows": [
-        {
-          "from": "22:15",
-          "to": "22:31",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "3",
-          "status": "onTime"
-        },
         {
           "from": "00:47",
           "to": "01:02",
@@ -331,19 +315,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "22:12",
-          "to": "22:18",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "D",
-          "status": "onTime"
-        },
-        {
           "from": "22:25",
           "to": "22:31",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
+          "status": "onTime"
+        },
+        {
+          "from": "00:57",
+          "to": "01:02",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "D",
           "status": "onTime"
         }
       ]
