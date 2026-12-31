@@ -20,8 +20,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "01:00",
-          "to": "01:02",
+          "from": "01:01",
+          "to": "01:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
@@ -81,8 +81,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "01:00",
-          "to": "01:02",
+          "from": "01:01",
+          "to": "01:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
@@ -253,18 +253,18 @@
       "title": "Saint-Michel Notre-Dame",
       "rows": [
         {
-          "from": "00:53",
-          "to": "01:02",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "1",
-          "status": "onTime"
-        },
-        {
           "from": "01:25",
           "to": "01:35",
           "train": "ELBA",
           "destinationName": "Saint-Martin d'Étampes",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "01:53",
+          "to": "02:02",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
         }
@@ -275,11 +275,11 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "00:57",
-          "to": "01:02",
+          "from": "00:58",
+          "to": "01:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "D",
+          "platform": "E",
           "status": "onTime"
         },
         {
@@ -297,8 +297,8 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "01:00",
-          "to": "01:02",
+          "from": "01:01",
+          "to": "01:03",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
