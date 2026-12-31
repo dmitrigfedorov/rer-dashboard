@@ -26,6 +26,14 @@
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "B",
           "status": "onTime"
+        },
+        {
+          "from": "01:33",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
+          "platform": "B",
+          "status": "onTime"
         }
       ]
     }
@@ -64,7 +72,7 @@
           "status": "onTime"
         },
         {
-          "from": "23:12",
+          "from": "23:10",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -85,6 +93,14 @@
           "to": "01:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "B",
+          "status": "onTime"
+        },
+        {
+          "from": "01:33",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
           "platform": "B",
           "status": "onTime"
         }
@@ -148,7 +164,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "22:37",
+          "from": "23:09",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -156,7 +172,7 @@
           "status": "onTime"
         },
         {
-          "from": "23:08",
+          "from": "23:51",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -173,7 +189,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "22:40",
+          "from": "23:08",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -181,7 +197,7 @@
           "status": "onTime"
         },
         {
-          "from": "23:08",
+          "from": "23:36",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -201,6 +217,14 @@
           "to": "01:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "01:13",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
           "platform": "1",
           "status": "onTime"
         }
@@ -231,6 +255,14 @@
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
+        },
+        {
+          "from": "01:19",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
+          "platform": "1",
+          "status": "onTime"
         }
       ]
     },
@@ -243,6 +275,14 @@
           "to": "01:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "1",
+          "status": "onTime"
+        },
+        {
+          "from": "01:21",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
           "platform": "1",
           "status": "onTime"
         }
@@ -259,6 +299,14 @@
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "1",
           "status": "onTime"
+        },
+        {
+          "from": "01:25",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
+          "platform": "1",
+          "status": "onTime"
         }
       ]
     },
@@ -271,6 +319,14 @@
           "to": "01:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "01:30",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
           "platform": "D",
           "status": "onTime"
         }
@@ -287,10 +343,18 @@
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "B",
           "status": "onTime"
+        },
+        {
+          "from": "01:33",
+          "to": "01:35",
+          "train": "",
+          "destinationName": "Saint-Martin d'Étampes",
+          "platform": "B",
+          "status": "onTime"
         }
       ]
     }
   ],
-  "busFetchedAt": "2026-12-31T21:36:01.769396Z",
-  "busFetchedAtParis": "31.12.2026, 22:36:01"
+  "busFetchedAt": "2026-12-31T21:41:24.345242Z",
+  "busFetchedAtParis": "31.12.2026, 22:41:24"
 }
