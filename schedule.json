@@ -28,8 +28,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "04:01",
-          "to": "04:03",
+          "from": "04:00",
+          "to": "04:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
@@ -97,8 +97,8 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "04:01",
-          "to": "04:03",
+          "from": "04:00",
+          "to": "04:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
@@ -259,19 +259,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "03:58",
-          "to": "04:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "E",
-          "status": "onTime"
-        },
-        {
           "from": "04:43",
           "to": "04:49",
           "train": "DEBA",
           "destinationName": "Dourdan",
           "platform": "E",
+          "status": "onTime"
+        },
+        {
+          "from": "05:10",
+          "to": "05:18",
+          "train": "MONA",
+          "destinationName": "Massy-Palaiseau",
+          "platform": "D",
           "status": "onTime"
         }
       ]
@@ -281,8 +281,8 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "04:01",
-          "to": "04:03",
+          "from": "04:00",
+          "to": "04:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
