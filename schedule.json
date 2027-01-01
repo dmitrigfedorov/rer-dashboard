@@ -6,16 +6,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "13:43",
-          "to": "13:45",
+          "from": "14:13",
+          "to": "14:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "14:13",
-          "to": "14:15",
+          "from": "14:43",
+          "to": "14:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -55,16 +55,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "13:43",
-          "to": "13:45",
+          "from": "14:13",
+          "to": "14:15",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "14:13",
-          "to": "14:15",
+          "from": "14:43",
+          "to": "14:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "13:47",
+          "from": "13:46",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "13:55",
+          "from": "13:53",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -129,14 +129,6 @@
       "title": "Bibliothèque François-Mitterrand",
       "destination": "Jean-Jacques Rousseau",
       "rows": [
-        {
-          "from": "13:45",
-          "to": "",
-          "train": "325",
-          "destinationName": "Château de Vincennes",
-          "platform": "",
-          "status": "onTime"
-        },
         {
           "from": "14:01",
           "to": "",
@@ -180,7 +172,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "13:52",
+          "from": "13:53",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -204,6 +196,14 @@
       "title": "Molière",
       "destination": "Hôpital Jean Rostand",
       "rows": [
+        {
+          "from": "13:46",
+          "to": "",
+          "train": "323",
+          "destinationName": "Hôpital Jean Rostand",
+          "platform": "",
+          "status": "onTime"
+        },
         {
           "from": "14:04",
           "to": "",
@@ -331,6 +331,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2027-01-01T12:41:02.018432Z",
-  "busFetchedAtParis": "01.01.2027, 13:41:02"
+  "busFetchedAt": "2027-01-01T12:46:12.266152Z",
+  "busFetchedAtParis": "01.01.2027, 13:46:12"
 }
