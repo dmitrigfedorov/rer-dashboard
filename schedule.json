@@ -6,16 +6,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "21:13",
-          "to": "21:15",
+          "from": "21:28",
+          "to": "21:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "21:29",
-          "to": "21:31",
+          "from": "21:43",
+          "to": "21:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -29,10 +29,10 @@
       "rows": [
         {
           "from": "21:15",
-          "to": "21:18",
+          "to": "21:14",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
-          "platform": "F",
+          "platform": "E",
           "status": "onTime"
         },
         {
@@ -55,16 +55,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "21:13",
-          "to": "21:15",
+          "from": "21:28",
+          "to": "21:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "21:29",
-          "to": "21:31",
+          "from": "21:43",
+          "to": "21:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "21:11",
+          "from": "21:24",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -88,7 +88,7 @@
           "status": "onTime"
         },
         {
-          "from": "21:24",
+          "from": "21:38",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -106,10 +106,10 @@
       "rows": [
         {
           "from": "21:15",
-          "to": "21:18",
+          "to": "21:14",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
-          "platform": "F",
+          "platform": "E",
           "status": "onTime"
         },
         {
@@ -161,6 +161,14 @@
           "destinationName": "Église de Saint-Mandé",
           "platform": "",
           "status": "onTime"
+        },
+        {
+          "from": "21:54",
+          "to": "",
+          "train": "325",
+          "destinationName": "Église de Saint-Mandé",
+          "platform": "",
+          "status": "onTime"
         }
       ]
     },
@@ -172,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "21:11",
+          "from": "21:19",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -180,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "21:20",
+          "from": "22:00",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -197,7 +205,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "21:10",
+          "from": "21:29",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -205,7 +213,7 @@
           "status": "onTime"
         },
         {
-          "from": "21:29",
+          "from": "21:52",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -314,10 +322,10 @@
       "rows": [
         {
           "from": "21:15",
-          "to": "21:18",
+          "to": "21:14",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
-          "platform": "F",
+          "platform": "E",
           "status": "onTime"
         },
         {
@@ -331,6 +339,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2027-01-01T20:11:02.128636Z",
-  "busFetchedAtParis": "01.01.2027, 21:11:02"
+  "busFetchedAt": "2027-01-01T20:16:16.804576Z",
+  "busFetchedAtParis": "01.01.2027, 21:16:16"
 }
