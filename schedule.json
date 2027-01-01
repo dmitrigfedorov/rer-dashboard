@@ -80,7 +80,15 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "07:25",
+          "from": "07:45",
+          "to": "",
+          "train": "325",
+          "destinationName": "Quai de la Gare",
+          "platform": "",
+          "status": "onTime"
+        },
+        {
+          "from": "08:04",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -128,6 +136,14 @@
           "destinationName": "Château de Vincennes",
           "platform": "",
           "status": "onTime"
+        },
+        {
+          "from": "08:08",
+          "to": "",
+          "train": "325",
+          "destinationName": "Château de Vincennes",
+          "platform": "",
+          "status": "onTime"
         }
       ]
     },
@@ -164,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "07:29",
+          "from": "07:49",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -172,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "07:49",
+          "from": "08:09",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -323,6 +339,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2027-01-01T06:26:12.237711Z",
-  "busFetchedAtParis": "01.01.2027, 07:26:12"
+  "busFetchedAt": "2027-01-01T06:31:16.240297Z",
+  "busFetchedAtParis": "01.01.2027, 07:31:16"
 }
