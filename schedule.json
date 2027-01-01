@@ -291,18 +291,18 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "03:29",
-          "to": "03:34",
-          "train": "ELBO",
-          "destinationName": "Saint-Martin d'Étampes",
-          "platform": "E",
-          "status": "onTime"
-        },
-        {
           "from": "03:57",
           "to": "04:02",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "E",
+          "status": "onTime"
+        },
+        {
+          "from": "04:43",
+          "to": "04:49",
+          "train": "DEBA",
+          "destinationName": "Dourdan",
           "platform": "E",
           "status": "onTime"
         }
