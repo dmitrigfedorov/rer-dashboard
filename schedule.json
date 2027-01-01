@@ -6,10 +6,18 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "23:57",
-          "to": "00:00",
-          "train": "GOTA",
-          "destinationName": "Montigny - Beauchamp",
+          "from": "05:13",
+          "to": "05:15",
+          "train": "ZORA",
+          "destinationName": "Paris Austerlitz",
+          "platform": "2B",
+          "status": "onTime"
+        },
+        {
+          "from": "05:43",
+          "to": "05:45",
+          "train": "ZORA",
+          "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         }
@@ -20,7 +28,7 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "03:02",
+          "from": "03:07",
           "to": "03:09",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
@@ -47,10 +55,18 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "23:57",
-          "to": "00:00",
-          "train": "GOTA",
-          "destinationName": "Montigny - Beauchamp",
+          "from": "05:13",
+          "to": "05:15",
+          "train": "ZORA",
+          "destinationName": "Paris Austerlitz",
+          "platform": "2B",
+          "status": "onTime"
+        },
+        {
+          "from": "05:43",
+          "to": "05:45",
+          "train": "ZORA",
+          "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         }
@@ -81,7 +97,7 @@
       "destination": "Ivry-sur-Seine",
       "rows": [
         {
-          "from": "03:02",
+          "from": "03:07",
           "to": "03:09",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
@@ -275,18 +291,18 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "03:03",
-          "to": "03:09",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "E",
-          "status": "onTime"
-        },
-        {
           "from": "03:29",
           "to": "03:34",
           "train": "ELBA",
           "destinationName": "Saint-Martin d'Étampes",
+          "platform": "E",
+          "status": "onTime"
+        },
+        {
+          "from": "03:57",
+          "to": "04:02",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
           "platform": "E",
           "status": "onTime"
         }
@@ -297,7 +313,7 @@
       "title": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "03:02",
+          "from": "03:07",
           "to": "03:09",
           "train": "ROMI",
           "destinationName": "Pont de Rungis Aéroport d'Orly",
