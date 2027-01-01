@@ -6,8 +6,8 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "22:29",
-          "to": "22:31",
+          "from": "22:28",
+          "to": "22:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -55,8 +55,8 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "22:29",
-          "to": "22:31",
+          "from": "22:28",
+          "to": "22:30",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -80,7 +80,7 @@
       "destination": "Émile Durkheim",
       "rows": [
         {
-          "from": "22:13",
+          "from": "23:07",
           "to": "",
           "train": "325",
           "destinationName": "Quai de la Gare",
@@ -128,6 +128,14 @@
           "destinationName": "Château de Vincennes",
           "platform": "",
           "status": "onTime"
+        },
+        {
+          "from": "22:35",
+          "to": "",
+          "train": "325",
+          "destinationName": "Château de Vincennes",
+          "platform": "",
+          "status": "onTime"
         }
       ]
     },
@@ -138,14 +146,6 @@
       "title": "Jean-Jacques Rousseau",
       "destination": "Église de Saint-Mandé",
       "rows": [
-        {
-          "from": "22:07",
-          "to": "",
-          "train": "325",
-          "destinationName": "Église de Saint-Mandé",
-          "platform": "",
-          "status": "onTime"
-        },
         {
           "from": "22:24",
           "to": "",
@@ -189,7 +189,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "22:13",
+          "from": "22:35",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -315,6 +315,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2027-01-01T21:06:02.692925Z",
-  "busFetchedAtParis": "01.01.2027, 22:06:02"
+  "busFetchedAt": "2027-01-01T21:16:02.484655Z",
+  "busFetchedAtParis": "01.01.2027, 22:16:02"
 }
