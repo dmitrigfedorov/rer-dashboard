@@ -153,13 +153,11 @@ def main():
             except Exception as e:
                 print(f'RER station refresh failed for {station_name}; retaining last available rows: {e}',file=sys.stderr)
                 rer_station_rows[station_id]=old_rer_stations.get(station_id,{}).get('rows',[])
-                stale_data=stale_data or bool(rer_station_rows[station_id])
                 continue
         station_rows=pair(station_visits,data[0])[:2]
         if not station_rows:
             station_rows=old_rer_stations.get(station_id,{}).get('rows',[])
             if station_rows:
-                stale_data=True
                 print(f'RER station {station_name}: empty response; retaining {len(station_rows)} cached rows',file=sys.stderr)
         rer_station_rows[station_id]=station_rows
     rer_stations=[{'id':station_id,'title':station_name,'rows':rer_station_rows.get(station_id,[])} for station_id,station_name,_ in RER_STATIONS]
