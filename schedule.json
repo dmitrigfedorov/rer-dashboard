@@ -1,5 +1,5 @@
 {
-  "fetchedAtParis": "02.01.2027, 20:51:19",
+  "fetchedAtParis": "02.01.2027, 20:56:01",
   "directions": [
     {
       "title": "Ivry-sur-Seine",
@@ -299,19 +299,19 @@
       "title": "Gare d'Austerlitz",
       "rows": [
         {
-          "from": "20:55",
-          "to": "21:03",
-          "train": "ROMI",
-          "destinationName": "Pont de Rungis Aéroport d'Orly",
-          "platform": "C",
-          "status": "onTime"
-        },
-        {
           "from": "21:10",
           "to": "21:18",
           "train": "MONA",
           "destinationName": "Massy-Palaiseau",
           "platform": "D",
+          "status": "onTime"
+        },
+        {
+          "from": "21:25",
+          "to": "21:33",
+          "train": "ROMI",
+          "destinationName": "Pont de Rungis Aéroport d'Orly",
+          "platform": "C",
           "status": "onTime"
         }
       ]
