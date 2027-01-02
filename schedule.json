@@ -6,16 +6,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "14:28",
-          "to": "14:30",
+          "from": "14:43",
+          "to": "14:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "14:43",
-          "to": "14:45",
+          "from": "14:58",
+          "to": "15:00",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -55,16 +55,16 @@
       "destination": "Bibliothèque François-Mitterrand",
       "rows": [
         {
-          "from": "14:28",
-          "to": "14:30",
+          "from": "14:43",
+          "to": "14:45",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
           "status": "onTime"
         },
         {
-          "from": "14:43",
-          "to": "14:45",
+          "from": "14:58",
+          "to": "15:00",
           "train": "ZORA",
           "destinationName": "Paris Austerlitz",
           "platform": "2B",
@@ -136,6 +136,14 @@
           "destinationName": "Château de Vincennes",
           "platform": "",
           "status": "onTime"
+        },
+        {
+          "from": "14:48",
+          "to": "",
+          "train": "325",
+          "destinationName": "Château de Vincennes",
+          "platform": "",
+          "status": "onTime"
         }
       ]
     },
@@ -147,7 +155,7 @@
       "destination": "Église de Saint-Mandé",
       "rows": [
         {
-          "from": "14:26",
+          "from": "14:36",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -155,7 +163,7 @@
           "status": "onTime"
         },
         {
-          "from": "14:35",
+          "from": "14:47",
           "to": "",
           "train": "325",
           "destinationName": "Église de Saint-Mandé",
@@ -172,7 +180,7 @@
       "destination": "Jean Le Galleu",
       "rows": [
         {
-          "from": "14:28",
+          "from": "14:44",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -180,7 +188,7 @@
           "status": "onTime"
         },
         {
-          "from": "14:43",
+          "from": "14:55",
           "to": "",
           "train": "125",
           "destinationName": "Jean Le Galleu",
@@ -197,7 +205,7 @@
       "destination": "Hôpital Jean Rostand",
       "rows": [
         {
-          "from": "14:29",
+          "from": "14:34",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -205,7 +213,7 @@
           "status": "onTime"
         },
         {
-          "from": "14:32",
+          "from": "14:47",
           "to": "",
           "train": "323",
           "destinationName": "Hôpital Jean Rostand",
@@ -331,6 +339,6 @@
       ]
     }
   ],
-  "busFetchedAt": "2027-01-02T13:26:02.840545Z",
-  "busFetchedAtParis": "02.01.2027, 14:26:02"
+  "busFetchedAt": "2027-01-02T13:31:15.491401Z",
+  "busFetchedAtParis": "02.01.2027, 14:31:15"
 }
